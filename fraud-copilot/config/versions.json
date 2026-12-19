@@ -1,0 +1,30 @@
+{
+  "active": "v2",
+  "versions": {
+    "v1": {
+      "description": "Simpler policy: transactions + merchant risk only, confidence threshold 0.70.",
+      "tools": [
+        "get_alert",
+        "get_transactions",
+        "get_merchant_risk",
+        "search_policy",
+        "search_case_notes"
+      ],
+      "confidence_threshold": 0.7,
+      "confidence_threshold_llm": 0.6
+    },
+    "v2": {
+      "description": "Adds the get_device_fingerprint tool and raises the confidence threshold to 0.80.",
+      "tools": [
+        "get_alert",
+        "get_transactions",
+        "get_merchant_risk",
+        "get_device_fingerprint",
+        "search_policy",
+        "search_case_notes"
+      ],
+      "confidence_threshold": 0.8,
+      "confidence_threshold_llm": 0.6
+    }
+  }
+}

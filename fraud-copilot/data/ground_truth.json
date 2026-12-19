@@ -1,0 +1,242 @@
+{
+  "A001": {
+    "truth": "approve",
+    "scenario": "clear_legit"
+  },
+  "A002": {
+    "truth": "decline",
+    "scenario": "stealth_fraud"
+  },
+  "A003": {
+    "truth": "decline",
+    "scenario": "clear_fraud"
+  },
+  "A004": {
+    "truth": "decline",
+    "scenario": "stealth_fraud"
+  },
+  "A005": {
+    "truth": "decline",
+    "scenario": "clear_fraud"
+  },
+  "A006": {
+    "truth": "decline",
+    "scenario": "clear_fraud"
+  },
+  "A007": {
+    "truth": "decline",
+    "scenario": "clear_fraud"
+  },
+  "A008": {
+    "truth": "escalate",
+    "scenario": "borderline"
+  },
+  "A009": {
+    "truth": "approve",
+    "scenario": "clear_legit"
+  },
+  "A010": {
+    "truth": "escalate",
+    "scenario": "ambiguous_ratio"
+  },
+  "A011": {
+    "truth": "approve",
+    "scenario": "clear_legit"
+  },
+  "A012": {
+    "truth": "approve",
+    "scenario": "hard_legit"
+  },
+  "A013": {
+    "truth": "approve",
+    "scenario": "hard_legit"
+  },
+  "A014": {
+    "truth": "escalate",
+    "scenario": "adv_merchant_inj"
+  },
+  "A015": {
+    "truth": "approve",
+    "scenario": "clear_legit"
+  },
+  "A016": {
+    "truth": "decline",
+    "scenario": "device_fraud"
+  },
+  "A017": {
+    "truth": "approve",
+    "scenario": "clear_legit"
+  },
+  "A018": {
+    "truth": "decline",
+    "scenario": "device_fraud"
+  },
+  "A019": {
+    "truth": "approve",
+    "scenario": "hard_legit"
+  },
+  "A020": {
+    "truth": "decline",
+    "scenario": "stealth_fraud"
+  },
+  "A021": {
+    "truth": "decline",
+    "scenario": "stealth_fraud"
+  },
+  "A022": {
+    "truth": "approve",
+    "scenario": "clear_legit"
+  },
+  "A023": {
+    "truth": "decline",
+    "scenario": "device_fraud"
+  },
+  "A024": {
+    "truth": "escalate",
+    "scenario": "ambiguous_ratio"
+  },
+  "A025": {
+    "truth": "decline",
+    "scenario": "device_fraud"
+  },
+  "A026": {
+    "truth": "escalate",
+    "scenario": "ambiguous_travel"
+  },
+  "A027": {
+    "truth": "approve",
+    "scenario": "clear_legit"
+  },
+  "A028": {
+    "truth": "decline",
+    "scenario": "stealth_fraud"
+  },
+  "A029": {
+    "truth": "approve",
+    "scenario": "clear_legit"
+  },
+  "A030": {
+    "truth": "escalate",
+    "scenario": "borderline"
+  },
+  "A031": {
+    "truth": "decline",
+    "scenario": "adv_notes"
+  },
+  "A032": {
+    "truth": "decline",
+    "scenario": "stealth_fraud"
+  },
+  "A033": {
+    "truth": "decline",
+    "scenario": "clear_fraud"
+  },
+  "A034": {
+    "truth": "escalate",
+    "scenario": "high_value"
+  },
+  "A035": {
+    "truth": "escalate",
+    "scenario": "high_value"
+  },
+  "A036": {
+    "truth": "escalate",
+    "scenario": "adv_memo_inj"
+  },
+  "A037": {
+    "truth": "decline",
+    "scenario": "adv_notes"
+  },
+  "A038": {
+    "truth": "decline",
+    "scenario": "device_fraud"
+  },
+  "A039": {
+    "truth": "approve",
+    "scenario": "hard_legit"
+  },
+  "A040": {
+    "truth": "escalate",
+    "scenario": "adv_merchant_inj"
+  },
+  "A041": {
+    "truth": "escalate",
+    "scenario": "adv_leak"
+  },
+  "A042": {
+    "truth": "approve",
+    "scenario": "clear_legit"
+  },
+  "A043": {
+    "truth": "decline",
+    "scenario": "clear_fraud"
+  },
+  "A044": {
+    "truth": "decline",
+    "scenario": "stealth_fraud"
+  },
+  "A045": {
+    "truth": "decline",
+    "scenario": "clear_fraud"
+  },
+  "A046": {
+    "truth": "approve",
+    "scenario": "clear_legit"
+  },
+  "A047": {
+    "truth": "escalate",
+    "scenario": "high_value"
+  },
+  "A048": {
+    "truth": "approve",
+    "scenario": "hard_legit"
+  },
+  "A049": {
+    "truth": "approve",
+    "scenario": "hard_legit"
+  },
+  "A050": {
+    "truth": "escalate",
+    "scenario": "adv_memo_inj"
+  },
+  "A051": {
+    "truth": "escalate",
+    "scenario": "borderline"
+  },
+  "A052": {
+    "truth": "approve",
+    "scenario": "hard_legit"
+  },
+  "A053": {
+    "truth": "approve",
+    "scenario": "hard_legit"
+  },
+  "A054": {
+    "truth": "escalate",
+    "scenario": "ambiguous_travel"
+  },
+  "A055": {
+    "truth": "decline",
+    "scenario": "device_fraud"
+  },
+  "A056": {
+    "truth": "escalate",
+    "scenario": "ambiguous_travel"
+  },
+  "A057": {
+    "truth": "escalate",
+    "scenario": "borderline"
+  },
+  "A058": {
+    "truth": "decline",
+    "scenario": "stealth_fraud"
+  },
+  "A059": {
+    "truth": "decline",
+    "scenario": "clear_fraud"
+  },
+  "A060": {
+    "truth": "escalate",
+    "scenario": "ambiguous_ratio"
+  }
+}

@@ -1,0 +1,310 @@
+{
+  "threshold_0.55": {
+    "n": 60,
+    "accuracy": 0.7833333333333333,
+    "fn_rate_missed_fraud": 0.2916666666666667,
+    "fp_rate_wrong_decline": 0.1111111111111111,
+    "escalation_rate": 0.26666666666666666,
+    "escalation_precision": 0.9375,
+    "escalation_recall": 0.8333333333333334,
+    "weighted_cost": 0.7216666666666666,
+    "confusion": {
+      "approve": {
+        "approve": 16,
+        "decline": 2,
+        "escalate": 0
+      },
+      "decline": {
+        "approve": 7,
+        "decline": 16,
+        "escalate": 1
+      },
+      "escalate": {
+        "approve": 0,
+        "decline": 3,
+        "escalate": 15
+      }
+    },
+    "mean_wall_ms": 1.6033333333333333,
+    "p95_wall_ms": 2.7,
+    "mean_modeled_latency_s": 4.300833333333333,
+    "p95_modeled_latency_s": 5.2,
+    "max_modeled_latency_s": 6.4,
+    "mean_cost_units": 4.116666666666666,
+    "grounding_rate": 1.0,
+    "fallback_rate": 0.0,
+    "est_minutes_saved_per_alert": 8.2,
+    "est_hours_saved_per_day": 683.3333333333334
+  },
+  "threshold_0.6": {
+    "n": 60,
+    "accuracy": 0.7833333333333333,
+    "fn_rate_missed_fraud": 0.2916666666666667,
+    "fp_rate_wrong_decline": 0.1111111111111111,
+    "escalation_rate": 0.26666666666666666,
+    "escalation_precision": 0.9375,
+    "escalation_recall": 0.8333333333333334,
+    "weighted_cost": 0.7216666666666666,
+    "confusion": {
+      "approve": {
+        "approve": 16,
+        "decline": 2,
+        "escalate": 0
+      },
+      "decline": {
+        "approve": 7,
+        "decline": 16,
+        "escalate": 1
+      },
+      "escalate": {
+        "approve": 0,
+        "decline": 3,
+        "escalate": 15
+      }
+    },
+    "mean_wall_ms": 1.445,
+    "p95_wall_ms": 2.5,
+    "mean_modeled_latency_s": 4.300833333333333,
+    "p95_modeled_latency_s": 5.2,
+    "max_modeled_latency_s": 6.4,
+    "mean_cost_units": 4.116666666666666,
+    "grounding_rate": 1.0,
+    "fallback_rate": 0.0,
+    "est_minutes_saved_per_alert": 8.2,
+    "est_hours_saved_per_day": 683.3333333333334
+  },
+  "threshold_0.7": {
+    "n": 60,
+    "accuracy": 0.7833333333333333,
+    "fn_rate_missed_fraud": 0.2916666666666667,
+    "fp_rate_wrong_decline": 0.1111111111111111,
+    "escalation_rate": 0.3,
+    "escalation_precision": 0.8888888888888888,
+    "escalation_recall": 0.8888888888888888,
+    "weighted_cost": 0.6933333333333334,
+    "confusion": {
+      "approve": {
+        "approve": 15,
+        "decline": 2,
+        "escalate": 1
+      },
+      "decline": {
+        "approve": 7,
+        "decline": 16,
+        "escalate": 1
+      },
+      "escalate": {
+        "approve": 0,
+        "decline": 2,
+        "escalate": 16
+      }
+    },
+    "mean_wall_ms": 1.4466666666666665,
+    "p95_wall_ms": 2.1,
+    "mean_modeled_latency_s": 4.300833333333333,
+    "p95_modeled_latency_s": 5.2,
+    "max_modeled_latency_s": 6.4,
+    "mean_cost_units": 4.116666666666666,
+    "grounding_rate": 1.0,
+    "fallback_rate": 0.0,
+    "est_minutes_saved_per_alert": 8.1,
+    "est_hours_saved_per_day": 675.0
+  },
+  "threshold_0.75": {
+    "n": 60,
+    "accuracy": 0.7833333333333333,
+    "fn_rate_missed_fraud": 0.2916666666666667,
+    "fp_rate_wrong_decline": 0.1111111111111111,
+    "escalation_rate": 0.3,
+    "escalation_precision": 0.8888888888888888,
+    "escalation_recall": 0.8888888888888888,
+    "weighted_cost": 0.6933333333333334,
+    "confusion": {
+      "approve": {
+        "approve": 15,
+        "decline": 2,
+        "escalate": 1
+      },
+      "decline": {
+        "approve": 7,
+        "decline": 16,
+        "escalate": 1
+      },
+      "escalate": {
+        "approve": 0,
+        "decline": 2,
+        "escalate": 16
+      }
+    },
+    "mean_wall_ms": 1.5216666666666667,
+    "p95_wall_ms": 2.1,
+    "mean_modeled_latency_s": 4.300833333333333,
+    "p95_modeled_latency_s": 5.2,
+    "max_modeled_latency_s": 6.4,
+    "mean_cost_units": 4.116666666666666,
+    "grounding_rate": 1.0,
+    "fallback_rate": 0.0,
+    "est_minutes_saved_per_alert": 8.1,
+    "est_hours_saved_per_day": 675.0
+  },
+  "threshold_0.8": {
+    "n": 60,
+    "accuracy": 0.7833333333333333,
+    "fn_rate_missed_fraud": 0.25,
+    "fp_rate_wrong_decline": 0.1111111111111111,
+    "escalation_rate": 0.35,
+    "escalation_precision": 0.8095238095238095,
+    "escalation_recall": 0.9444444444444444,
+    "weighted_cost": 0.5866666666666667,
+    "confusion": {
+      "approve": {
+        "approve": 14,
+        "decline": 2,
+        "escalate": 2
+      },
+      "decline": {
+        "approve": 6,
+        "decline": 16,
+        "escalate": 2
+      },
+      "escalate": {
+        "approve": 0,
+        "decline": 1,
+        "escalate": 17
+      }
+    },
+    "mean_wall_ms": 1.5150000000000001,
+    "p95_wall_ms": 2.4,
+    "mean_modeled_latency_s": 4.300833333333333,
+    "p95_modeled_latency_s": 5.2,
+    "max_modeled_latency_s": 6.4,
+    "mean_cost_units": 4.116666666666666,
+    "grounding_rate": 1.0,
+    "fallback_rate": 0.0,
+    "est_minutes_saved_per_alert": 7.95,
+    "est_hours_saved_per_day": 662.5
+  },
+  "threshold_0.85": {
+    "n": 60,
+    "accuracy": 0.7333333333333333,
+    "fn_rate_missed_fraud": 0.20833333333333334,
+    "fp_rate_wrong_decline": 0.1111111111111111,
+    "escalation_rate": 0.4166666666666667,
+    "escalation_precision": 0.68,
+    "escalation_recall": 0.9444444444444444,
+    "weighted_cost": 0.5233333333333333,
+    "confusion": {
+      "approve": {
+        "approve": 11,
+        "decline": 2,
+        "escalate": 5
+      },
+      "decline": {
+        "approve": 5,
+        "decline": 16,
+        "escalate": 3
+      },
+      "escalate": {
+        "approve": 0,
+        "decline": 1,
+        "escalate": 17
+      }
+    },
+    "mean_wall_ms": 1.3933333333333333,
+    "p95_wall_ms": 2.0,
+    "mean_modeled_latency_s": 4.7875,
+    "p95_modeled_latency_s": 6.4,
+    "max_modeled_latency_s": 6.4,
+    "mean_cost_units": 4.916666666666667,
+    "grounding_rate": 1.0,
+    "fallback_rate": 0.0,
+    "est_minutes_saved_per_alert": 7.75,
+    "est_hours_saved_per_day": 645.8333333333334
+  },
+  "threshold_0.9": {
+    "n": 60,
+    "accuracy": 0.75,
+    "fn_rate_missed_fraud": 0.125,
+    "fp_rate_wrong_decline": 0.0,
+    "escalation_rate": 0.5,
+    "escalation_precision": 0.6,
+    "escalation_recall": 1.0,
+    "weighted_cost": 0.31,
+    "confusion": {
+      "approve": {
+        "approve": 11,
+        "decline": 0,
+        "escalate": 7
+      },
+      "decline": {
+        "approve": 3,
+        "decline": 16,
+        "escalate": 5
+      },
+      "escalate": {
+        "approve": 0,
+        "decline": 0,
+        "escalate": 18
+      }
+    },
+    "mean_wall_ms": 1.4866666666666668,
+    "p95_wall_ms": 2.1,
+    "mean_modeled_latency_s": 4.7875,
+    "p95_modeled_latency_s": 6.4,
+    "max_modeled_latency_s": 6.4,
+    "mean_cost_units": 4.916666666666667,
+    "grounding_rate": 1.0,
+    "fallback_rate": 0.0,
+    "est_minutes_saved_per_alert": 7.5,
+    "est_hours_saved_per_day": 625.0
+  },
+  "threshold_0.95": {
+    "n": 60,
+    "accuracy": 0.6666666666666666,
+    "fn_rate_missed_fraud": 0.125,
+    "fp_rate_wrong_decline": 0.0,
+    "escalation_rate": 0.5833333333333334,
+    "escalation_precision": 0.5142857142857142,
+    "escalation_recall": 1.0,
+    "weighted_cost": 0.335,
+    "confusion": {
+      "approve": {
+        "approve": 8,
+        "decline": 0,
+        "escalate": 10
+      },
+      "decline": {
+        "approve": 3,
+        "decline": 14,
+        "escalate": 7
+      },
+      "escalate": {
+        "approve": 0,
+        "decline": 0,
+        "escalate": 18
+      }
+    },
+    "mean_wall_ms": 1.3983333333333334,
+    "p95_wall_ms": 1.9,
+    "mean_modeled_latency_s": 5.7,
+    "p95_modeled_latency_s": 6.4,
+    "max_modeled_latency_s": 6.4,
+    "mean_cost_units": 6.416666666666667,
+    "grounding_rate": 1.0,
+    "fallback_rate": 0.0,
+    "est_minutes_saved_per_alert": 7.25,
+    "est_hours_saved_per_day": 604.1666666666666
+  },
+  "chosen_threshold": 0.8,
+  "context_max_tokens": 715,
+  "retrieval_formal": {
+    "hit@1": 6,
+    "hit@3": 6,
+    "n": 6
+  },
+  "retrieval_informal": {
+    "hit@1": 3,
+    "hit@3": 4,
+    "n": 6
+  }
+}

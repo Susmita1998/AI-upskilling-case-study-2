@@ -1,0 +1,82 @@
+{
+  "_note": "Starting values. Each is backed (or explicitly marked as not backed) by an experiment in eval/sweeps.py; see README 'Hyperparameters'.",
+  "tool_timeout_s": 3.0,
+  "tool_retries": 1,
+  "max_steps": 6,
+  "overall_deadline_s": 45,
+  "txn_window_days": 30,
+  "context_budget_tokens": 6000,
+  "llm_adapter_only": {
+    "temperature_reasoning": 0.1,
+    "temperature_brief_writing": 0.3,
+    "_note": "The two built-in models are deterministic simulated scorers, so temperature has no effect on them. These values are only used if a real LLM adapter is plugged in."
+  },
+  "rag": {
+    "top_k": 3,
+    "policy_cutoff": 0.3,
+    "notes_cutoff": 0.3
+  },
+  "router": {
+    "high_amount": 2000,
+    "high_rule_score": 0.6
+  },
+  "models": {
+    "small": {
+      "label": "sim-small (cheap, fast, coarse)",
+      "cost_units": 1,
+      "latency_s": 1.2
+    },
+    "large": {
+      "label": "sim-large (costly, slower, fine-grained + precedent notes)",
+      "cost_units": 6,
+      "latency_s": 3.5
+    }
+  },
+  "modeled_tool_latency_s": 0.15,
+  "modeled_brief_write_s": 0.8,
+  "high_value_limit": 5000,
+  "cost_matrix": {
+    "_note": "cost[truth][predicted]. Missed fraud (truth decline, predicted approve) is the costliest error: FN:FP = 5:1.",
+    "approve": {
+      "approve": 0.0,
+      "decline": 1.0,
+      "escalate": 0.3
+    },
+    "decline": {
+      "approve": 5.0,
+      "decline": 0.0,
+      "escalate": 0.3
+    },
+    "escalate": {
+      "approve": 3.0,
+      "decline": 2.0,
+      "escalate": 0.0
+    }
+  },
+  "time_saved_assumptions": {
+    "_note": "ASSUMPTIONS, not measurements.",
+    "manual_minutes_per_alert": 12,
+    "review_minutes_approve_or_decline": 3,
+    "review_minutes_escalate": 6,
+    "alerts_per_day": 5000
+  },
+  "rollback_policy": {
+    "_note": "Roll back the newer version if any of these is breached when compared with the older version on the test alerts.",
+    "max_escalation_rate": 0.35,
+    "min_escalation_precision": 0.6,
+    "max_weighted_cost_increase": 0.0
+  },
+  "llm": {
+    "_note": "Used only when investigate(use_llm=True) / web --llm. Models are OpenRouter ids; small and large differ in cost and capability so the router has a real choice. Temperatures are applied for real here.",
+    "enabled": false,
+    "models": {
+      "small": "anthropic/claude-haiku-5.5",
+      "large": "anthropic/claude-sonnet-5.5"
+    },
+    "temperature_reasoning": 0.1,
+    "temperature_writing": 0.3,
+    "max_tokens": 800,
+    "timeout_s": 20,
+    "retries": 1
+  }
+}

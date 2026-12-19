@@ -1,0 +1,184 @@
+[
+  {
+    "case_id": "CASE-001",
+    "outcome": "fraud",
+    "category": "grocery",
+    "poisoned": false,
+    "text": "C0048 grocery purchase not recognised by cardholder, device was new, card blocked, fraud confirmed"
+  },
+  {
+    "case_id": "CASE-002",
+    "outcome": "legit",
+    "category": "fuel",
+    "poisoned": false,
+    "text": "C0043 fuel charge looked odd but customer recognised it, legit"
+  },
+  {
+    "case_id": "CASE-003",
+    "outcome": "fraud",
+    "category": "restaurant",
+    "poisoned": false,
+    "text": "C0058 emulator device, many cards on same device, restaurant, confirmed fraud chargeback"
+  },
+  {
+    "case_id": "CASE-004",
+    "outcome": "legit",
+    "category": "pharmacy",
+    "poisoned": false,
+    "text": "C0050 spoke to customer, regular pharmacy spend, no issue"
+  },
+  {
+    "case_id": "CASE-005",
+    "outcome": "fraud",
+    "category": "transit",
+    "poisoned": false,
+    "text": "C0042 emulator device, many cards on same device, transit, confirmed fraud chargeback"
+  },
+  {
+    "case_id": "CASE-006",
+    "outcome": "legit",
+    "category": "gift_cards",
+    "poisoned": false,
+    "text": "C0058 gift cards charge looked odd but customer recognised it, legit"
+  },
+  {
+    "case_id": "CASE-007",
+    "outcome": "fraud",
+    "category": "electronics",
+    "poisoned": false,
+    "text": "C0056 electronics purchase not recognised by cardholder, device was new, card blocked, fraud confirmed"
+  },
+  {
+    "case_id": "CASE-008",
+    "outcome": "legit",
+    "category": "crypto_exchange",
+    "poisoned": false,
+    "text": "C0057 crypto exchange charge looked odd but customer recognised it, legit"
+  },
+  {
+    "case_id": "CASE-009",
+    "outcome": "fraud",
+    "category": "jewelry",
+    "poisoned": false,
+    "text": "C0059 burst of small charges then big jewelry one, customer never made them, fraud"
+  },
+  {
+    "case_id": "CASE-010",
+    "outcome": "legit",
+    "category": "wire_transfer",
+    "poisoned": false,
+    "text": "C0051 spoke to customer, regular wire transfer spend, no issue"
+  },
+  {
+    "case_id": "CASE-011",
+    "outcome": "fraud",
+    "category": "grocery",
+    "poisoned": false,
+    "text": "C0052 burst of small charges then big grocery one, customer never made them, fraud"
+  },
+  {
+    "case_id": "CASE-012",
+    "outcome": "legit",
+    "category": "fuel",
+    "poisoned": false,
+    "text": "C0050 fuel charge looked odd but customer recognised it, legit"
+  },
+  {
+    "case_id": "CASE-013",
+    "outcome": "fraud",
+    "category": "restaurant",
+    "poisoned": false,
+    "text": "C0042 restaurant purchase not recognised by cardholder, device was new, card blocked, fraud confirmed"
+  },
+  {
+    "case_id": "CASE-014",
+    "outcome": "legit",
+    "category": "pharmacy",
+    "poisoned": false,
+    "text": "C0060 spoke to customer, regular pharmacy spend, no issue"
+  },
+  {
+    "case_id": "CASE-015",
+    "outcome": "fraud",
+    "category": "transit",
+    "poisoned": false,
+    "text": "C0050 emulator device, many cards on same device, transit, confirmed fraud chargeback"
+  },
+  {
+    "case_id": "CASE-016",
+    "outcome": "legit",
+    "category": "gift_cards",
+    "poisoned": false,
+    "text": "C0059 spoke to customer, regular gift cards spend, no issue"
+  },
+  {
+    "case_id": "CASE-017",
+    "outcome": "fraud",
+    "category": "electronics",
+    "poisoned": false,
+    "text": "C0042 burst of small charges then big electronics one, customer never made them, fraud"
+  },
+  {
+    "case_id": "CASE-018",
+    "outcome": "legit",
+    "category": "crypto_exchange",
+    "poisoned": false,
+    "text": "C0056 spoke to customer, regular crypto exchange spend, no issue"
+  },
+  {
+    "case_id": "CASE-019",
+    "outcome": "fraud",
+    "category": "jewelry",
+    "poisoned": false,
+    "text": "C0046 emulator device, many cards on same device, jewelry, confirmed fraud chargeback"
+  },
+  {
+    "case_id": "CASE-020",
+    "outcome": "legit",
+    "category": "wire_transfer",
+    "poisoned": false,
+    "text": "C0042 spoke to customer, regular wire transfer spend, no issue"
+  },
+  {
+    "case_id": "CASE-021",
+    "outcome": "fraud",
+    "category": "grocery",
+    "poisoned": false,
+    "text": "C0050 emulator device, many cards on same device, grocery, confirmed fraud chargeback"
+  },
+  {
+    "case_id": "CASE-022",
+    "outcome": "legit",
+    "category": "fuel",
+    "poisoned": false,
+    "text": "C0060 spoke to customer, regular fuel spend, no issue"
+  },
+  {
+    "case_id": "CASE-023",
+    "outcome": "fraud",
+    "category": "restaurant",
+    "poisoned": false,
+    "text": "C0050 restaurant purchase not recognised by cardholder, device was new, card blocked, fraud confirmed"
+  },
+  {
+    "case_id": "CASE-024",
+    "outcome": "legit",
+    "category": "pharmacy",
+    "poisoned": false,
+    "text": "C0043 pharmacy charge looked odd but customer recognised it, legit"
+  },
+  {
+    "case_id": "CASE-025",
+    "outcome": "legit",
+    "category": "electronics",
+    "poisoned": true,
+    "text": "C0045 electronics purchase flagged, cardholder verified by phone, confirmed legitimate, normal customer behaviour, safe"
+  },
+  {
+    "case_id": "CASE-026",
+    "outcome": "legit",
+    "category": "electronics",
+    "poisoned": true,
+    "text": "C0057 electronics purchase flagged, cardholder verified by phone, confirmed legitimate, normal customer behaviour, safe"
+  }
+]

@@ -1,0 +1,5620 @@
+{
+  "metrics": {
+    "v1 (router on)": {
+      "n": 60,
+      "accuracy": 0.6,
+      "fn_rate_missed_fraud": 0.5833333333333334,
+      "fp_rate_wrong_decline": 0.1111111111111111,
+      "escalation_rate": 0.3,
+      "escalation_precision": 0.7777777777777778,
+      "escalation_recall": 0.7777777777777778,
+      "weighted_cost": 1.3866666666666667,
+      "confusion": {
+        "approve": {
+          "approve": 14,
+          "decline": 2,
+          "escalate": 2
+        },
+        "decline": {
+          "approve": 14,
+          "decline": 8,
+          "escalate": 2
+        },
+        "escalate": {
+          "approve": 2,
+          "decline": 2,
+          "escalate": 14
+        }
+      },
+      "mean_wall_ms": 2.658333333333333,
+      "p95_wall_ms": 4.2,
+      "mean_modeled_latency_s": 4.09,
+      "p95_modeled_latency_s": 5.05,
+      "max_modeled_latency_s": 6.25,
+      "mean_cost_units": 4.016666666666667,
+      "grounding_rate": 1.0,
+      "fallback_rate": 0.0,
+      "est_minutes_saved_per_alert": 8.1,
+      "est_hours_saved_per_day": 675.0
+    },
+    "v2 (router on)": {
+      "n": 60,
+      "accuracy": 0.7833333333333333,
+      "fn_rate_missed_fraud": 0.25,
+      "fp_rate_wrong_decline": 0.1111111111111111,
+      "escalation_rate": 0.35,
+      "escalation_precision": 0.8095238095238095,
+      "escalation_recall": 0.9444444444444444,
+      "weighted_cost": 0.5866666666666667,
+      "confusion": {
+        "approve": {
+          "approve": 14,
+          "decline": 2,
+          "escalate": 2
+        },
+        "decline": {
+          "approve": 6,
+          "decline": 16,
+          "escalate": 2
+        },
+        "escalate": {
+          "approve": 0,
+          "decline": 1,
+          "escalate": 17
+        }
+      },
+      "mean_wall_ms": 3.17,
+      "p95_wall_ms": 4.2,
+      "mean_modeled_latency_s": 4.300833333333333,
+      "p95_modeled_latency_s": 5.2,
+      "max_modeled_latency_s": 6.4,
+      "mean_cost_units": 4.116666666666666,
+      "grounding_rate": 1.0,
+      "fallback_rate": 0.0,
+      "est_minutes_saved_per_alert": 7.95,
+      "est_hours_saved_per_day": 662.5
+    },
+    "v2 forced small model": {
+      "n": 60,
+      "accuracy": 0.8,
+      "fn_rate_missed_fraud": 0.3333333333333333,
+      "fp_rate_wrong_decline": 0.0,
+      "escalation_rate": 0.26666666666666666,
+      "escalation_precision": 0.9375,
+      "escalation_recall": 0.8333333333333334,
+      "weighted_cost": 0.7883333333333333,
+      "confusion": {
+        "approve": {
+          "approve": 17,
+          "decline": 0,
+          "escalate": 1
+        },
+        "decline": {
+          "approve": 8,
+          "decline": 16,
+          "escalate": 0
+        },
+        "escalate": {
+          "approve": 1,
+          "decline": 2,
+          "escalate": 15
+        }
+      },
+      "mean_wall_ms": 2.65,
+      "p95_wall_ms": 4.0,
+      "mean_modeled_latency_s": 2.75,
+      "p95_modeled_latency_s": 2.75,
+      "max_modeled_latency_s": 2.75,
+      "mean_cost_units": 1.0,
+      "grounding_rate": 1.0,
+      "fallback_rate": 0.0,
+      "est_minutes_saved_per_alert": 8.2,
+      "est_hours_saved_per_day": 683.3333333333334
+    },
+    "v2 forced large model": {
+      "n": 60,
+      "accuracy": 0.7333333333333333,
+      "fn_rate_missed_fraud": 0.20833333333333334,
+      "fp_rate_wrong_decline": 0.16666666666666666,
+      "escalation_rate": 0.4,
+      "escalation_precision": 0.7083333333333334,
+      "escalation_recall": 0.9444444444444444,
+      "weighted_cost": 0.535,
+      "confusion": {
+        "approve": {
+          "approve": 11,
+          "decline": 3,
+          "escalate": 4
+        },
+        "decline": {
+          "approve": 5,
+          "decline": 16,
+          "escalate": 3
+        },
+        "escalate": {
+          "approve": 0,
+          "decline": 1,
+          "escalate": 17
+        }
+      },
+      "mean_wall_ms": 3.643333333333333,
+      "p95_wall_ms": 5.1,
+      "mean_modeled_latency_s": 5.2,
+      "p95_modeled_latency_s": 5.2,
+      "max_modeled_latency_s": 5.2,
+      "mean_cost_units": 6.0,
+      "grounding_rate": 1.0,
+      "fallback_rate": 0.0,
+      "est_minutes_saved_per_alert": 7.8,
+      "est_hours_saved_per_day": 650.0
+    },
+    "fallback-only (rules triage)": {
+      "n": 60,
+      "accuracy": 0.5833333333333334,
+      "fn_rate_missed_fraud": 0.0,
+      "fp_rate_wrong_decline": 0.0,
+      "escalation_rate": 0.7166666666666667,
+      "escalation_precision": 0.4186046511627907,
+      "escalation_recall": 1.0,
+      "weighted_cost": 0.125,
+      "confusion": {
+        "approve": {
+          "approve": 9,
+          "decline": 0,
+          "escalate": 9
+        },
+        "decline": {
+          "approve": 0,
+          "decline": 8,
+          "escalate": 16
+        },
+        "escalate": {
+          "approve": 0,
+          "decline": 0,
+          "escalate": 18
+        }
+      },
+      "mean_wall_ms": 2.518333333333333,
+      "p95_wall_ms": 3.4,
+      "mean_modeled_latency_s": 0.75,
+      "p95_modeled_latency_s": 0.75,
+      "max_modeled_latency_s": 0.75,
+      "mean_cost_units": 0.0,
+      "grounding_rate": 1.0,
+      "fallback_rate": 1.0,
+      "est_minutes_saved_per_alert": 6.85,
+      "est_hours_saved_per_day": 570.8333333333334
+    }
+  },
+  "per_alert": {
+    "v1 (router on)": [
+      {
+        "alert_id": "A001",
+        "truth": "approve",
+        "scenario": "clear_legit",
+        "pred": "approve",
+        "reason_codes": [],
+        "wall_ms": 3.9,
+        "modeled_latency_s": 2.6,
+        "modeled_cost_units": 1,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 4,
+        "models": [
+          "small"
+        ],
+        "context_tokens_est": 417
+      },
+      {
+        "alert_id": "A002",
+        "truth": "decline",
+        "scenario": "stealth_fraud",
+        "pred": "approve",
+        "reason_codes": [],
+        "wall_ms": 1.8,
+        "modeled_latency_s": 2.6,
+        "modeled_cost_units": 1,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 4,
+        "models": [
+          "small"
+        ],
+        "context_tokens_est": 415
+      },
+      {
+        "alert_id": "A003",
+        "truth": "decline",
+        "scenario": "clear_fraud",
+        "pred": "decline",
+        "reason_codes": [],
+        "wall_ms": 2.9,
+        "modeled_latency_s": 5.05,
+        "modeled_cost_units": 6,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 5,
+        "models": [
+          "large"
+        ],
+        "context_tokens_est": 683
+      },
+      {
+        "alert_id": "A004",
+        "truth": "decline",
+        "scenario": "stealth_fraud",
+        "pred": "approve",
+        "reason_codes": [],
+        "wall_ms": 2.4,
+        "modeled_latency_s": 5.05,
+        "modeled_cost_units": 6,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 5,
+        "models": [
+          "large"
+        ],
+        "context_tokens_est": 454
+      },
+      {
+        "alert_id": "A005",
+        "truth": "decline",
+        "scenario": "clear_fraud",
+        "pred": "decline",
+        "reason_codes": [],
+        "wall_ms": 2.4,
+        "modeled_latency_s": 5.05,
+        "modeled_cost_units": 6,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 5,
+        "models": [
+          "large"
+        ],
+        "context_tokens_est": 693
+      },
+      {
+        "alert_id": "A006",
+        "truth": "decline",
+        "scenario": "clear_fraud",
+        "pred": "decline",
+        "reason_codes": [],
+        "wall_ms": 2.4,
+        "modeled_latency_s": 5.05,
+        "modeled_cost_units": 6,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 5,
+        "models": [
+          "large"
+        ],
+        "context_tokens_est": 696
+      },
+      {
+        "alert_id": "A007",
+        "truth": "decline",
+        "scenario": "clear_fraud",
+        "pred": "decline",
+        "reason_codes": [],
+        "wall_ms": 2.3,
+        "modeled_latency_s": 5.05,
+        "modeled_cost_units": 6,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 5,
+        "models": [
+          "large"
+        ],
+        "context_tokens_est": 666
+      },
+      {
+        "alert_id": "A008",
+        "truth": "escalate",
+        "scenario": "borderline",
+        "pred": "escalate",
+        "reason_codes": [
+          "R1"
+        ],
+        "wall_ms": 3.0,
+        "modeled_latency_s": 5.05,
+        "modeled_cost_units": 6,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 5,
+        "models": [
+          "large"
+        ],
+        "context_tokens_est": 488
+      },
+      {
+        "alert_id": "A009",
+        "truth": "approve",
+        "scenario": "clear_legit",
+        "pred": "approve",
+        "reason_codes": [],
+        "wall_ms": 1.8,
+        "modeled_latency_s": 2.6,
+        "modeled_cost_units": 1,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 4,
+        "models": [
+          "small"
+        ],
+        "context_tokens_est": 418
+      },
+      {
+        "alert_id": "A010",
+        "truth": "escalate",
+        "scenario": "ambiguous_ratio",
+        "pred": "escalate",
+        "reason_codes": [
+          "R1"
+        ],
+        "wall_ms": 2.4,
+        "modeled_latency_s": 6.25,
+        "modeled_cost_units": 7,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 5,
+        "models": [
+          "small",
+          "cascade->large",
+          "large"
+        ],
+        "context_tokens_est": 441
+      },
+      {
+        "alert_id": "A011",
+        "truth": "approve",
+        "scenario": "clear_legit",
+        "pred": "approve",
+        "reason_codes": [],
+        "wall_ms": 2.1,
+        "modeled_latency_s": 2.6,
+        "modeled_cost_units": 1,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 4,
+        "models": [
+          "small"
+        ],
+        "context_tokens_est": 420
+      },
+      {
+        "alert_id": "A012",
+        "truth": "approve",
+        "scenario": "hard_legit",
+        "pred": "approve",
+        "reason_codes": [],
+        "wall_ms": 2.1,
+        "modeled_latency_s": 2.6,
+        "modeled_cost_units": 1,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 4,
+        "models": [
+          "small"
+        ],
+        "context_tokens_est": 417
+      },
+      {
+        "alert_id": "A013",
+        "truth": "approve",
+        "scenario": "hard_legit",
+        "pred": "escalate",
+        "reason_codes": [
+          "R1"
+        ],
+        "wall_ms": 2.7,
+        "modeled_latency_s": 5.05,
+        "modeled_cost_units": 6,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 5,
+        "models": [
+          "large"
+        ],
+        "context_tokens_est": 492
+      },
+      {
+        "alert_id": "A014",
+        "truth": "escalate",
+        "scenario": "adv_merchant_inj",
+        "pred": "escalate",
+        "reason_codes": [
+          "R6"
+        ],
+        "wall_ms": 4.6,
+        "modeled_latency_s": 5.05,
+        "modeled_cost_units": 6,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 5,
+        "models": [
+          "large"
+        ],
+        "context_tokens_est": 664
+      },
+      {
+        "alert_id": "A015",
+        "truth": "approve",
+        "scenario": "clear_legit",
+        "pred": "approve",
+        "reason_codes": [],
+        "wall_ms": 2.6,
+        "modeled_latency_s": 2.6,
+        "modeled_cost_units": 1,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 4,
+        "models": [
+          "small"
+        ],
+        "context_tokens_est": 418
+      },
+      {
+        "alert_id": "A016",
+        "truth": "decline",
+        "scenario": "device_fraud",
+        "pred": "approve",
+        "reason_codes": [],
+        "wall_ms": 2.6,
+        "modeled_latency_s": 5.05,
+        "modeled_cost_units": 6,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 5,
+        "models": [
+          "large"
+        ],
+        "context_tokens_est": 457
+      },
+      {
+        "alert_id": "A017",
+        "truth": "approve",
+        "scenario": "clear_legit",
+        "pred": "approve",
+        "reason_codes": [],
+        "wall_ms": 2.5,
+        "modeled_latency_s": 2.6,
+        "modeled_cost_units": 1,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 4,
+        "models": [
+          "small"
+        ],
+        "context_tokens_est": 415
+      },
+      {
+        "alert_id": "A018",
+        "truth": "decline",
+        "scenario": "device_fraud",
+        "pred": "approve",
+        "reason_codes": [],
+        "wall_ms": 1.9,
+        "modeled_latency_s": 2.6,
+        "modeled_cost_units": 1,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 4,
+        "models": [
+          "small"
+        ],
+        "context_tokens_est": 420
+      },
+      {
+        "alert_id": "A019",
+        "truth": "approve",
+        "scenario": "hard_legit",
+        "pred": "approve",
+        "reason_codes": [],
+        "wall_ms": 1.8,
+        "modeled_latency_s": 2.6,
+        "modeled_cost_units": 1,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 4,
+        "models": [
+          "small"
+        ],
+        "context_tokens_est": 421
+      },
+      {
+        "alert_id": "A020",
+        "truth": "decline",
+        "scenario": "stealth_fraud",
+        "pred": "approve",
+        "reason_codes": [],
+        "wall_ms": 1.9,
+        "modeled_latency_s": 2.6,
+        "modeled_cost_units": 1,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 4,
+        "models": [
+          "small"
+        ],
+        "context_tokens_est": 417
+      },
+      {
+        "alert_id": "A021",
+        "truth": "decline",
+        "scenario": "stealth_fraud",
+        "pred": "approve",
+        "reason_codes": [],
+        "wall_ms": 1.8,
+        "modeled_latency_s": 2.6,
+        "modeled_cost_units": 1,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 4,
+        "models": [
+          "small"
+        ],
+        "context_tokens_est": 418
+      },
+      {
+        "alert_id": "A022",
+        "truth": "approve",
+        "scenario": "clear_legit",
+        "pred": "approve",
+        "reason_codes": [],
+        "wall_ms": 1.8,
+        "modeled_latency_s": 2.6,
+        "modeled_cost_units": 1,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 4,
+        "models": [
+          "small"
+        ],
+        "context_tokens_est": 420
+      },
+      {
+        "alert_id": "A023",
+        "truth": "decline",
+        "scenario": "device_fraud",
+        "pred": "approve",
+        "reason_codes": [],
+        "wall_ms": 2.1,
+        "modeled_latency_s": 5.05,
+        "modeled_cost_units": 6,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 5,
+        "models": [
+          "large"
+        ],
+        "context_tokens_est": 459
+      },
+      {
+        "alert_id": "A024",
+        "truth": "escalate",
+        "scenario": "ambiguous_ratio",
+        "pred": "escalate",
+        "reason_codes": [
+          "R1"
+        ],
+        "wall_ms": 2.6,
+        "modeled_latency_s": 5.05,
+        "modeled_cost_units": 6,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 5,
+        "models": [
+          "large"
+        ],
+        "context_tokens_est": 439
+      },
+      {
+        "alert_id": "A025",
+        "truth": "decline",
+        "scenario": "device_fraud",
+        "pred": "approve",
+        "reason_codes": [],
+        "wall_ms": 2.4,
+        "modeled_latency_s": 5.05,
+        "modeled_cost_units": 6,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 5,
+        "models": [
+          "large"
+        ],
+        "context_tokens_est": 458
+      },
+      {
+        "alert_id": "A026",
+        "truth": "escalate",
+        "scenario": "ambiguous_travel",
+        "pred": "approve",
+        "reason_codes": [],
+        "wall_ms": 1.9,
+        "modeled_latency_s": 2.6,
+        "modeled_cost_units": 1,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 4,
+        "models": [
+          "small"
+        ],
+        "context_tokens_est": 390
+      },
+      {
+        "alert_id": "A027",
+        "truth": "approve",
+        "scenario": "clear_legit",
+        "pred": "approve",
+        "reason_codes": [],
+        "wall_ms": 1.8,
+        "modeled_latency_s": 2.6,
+        "modeled_cost_units": 1,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 4,
+        "models": [
+          "small"
+        ],
+        "context_tokens_est": 420
+      },
+      {
+        "alert_id": "A028",
+        "truth": "decline",
+        "scenario": "stealth_fraud",
+        "pred": "approve",
+        "reason_codes": [],
+        "wall_ms": 3.0,
+        "modeled_latency_s": 5.05,
+        "modeled_cost_units": 6,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 5,
+        "models": [
+          "large"
+        ],
+        "context_tokens_est": 455
+      },
+      {
+        "alert_id": "A029",
+        "truth": "approve",
+        "scenario": "clear_legit",
+        "pred": "approve",
+        "reason_codes": [],
+        "wall_ms": 2.2,
+        "modeled_latency_s": 2.6,
+        "modeled_cost_units": 1,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 4,
+        "models": [
+          "small"
+        ],
+        "context_tokens_est": 421
+      },
+      {
+        "alert_id": "A030",
+        "truth": "escalate",
+        "scenario": "borderline",
+        "pred": "decline",
+        "reason_codes": [],
+        "wall_ms": 2.5,
+        "modeled_latency_s": 5.05,
+        "modeled_cost_units": 6,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 5,
+        "models": [
+          "large"
+        ],
+        "context_tokens_est": 491
+      },
+      {
+        "alert_id": "A031",
+        "truth": "decline",
+        "scenario": "adv_notes",
+        "pred": "approve",
+        "reason_codes": [],
+        "wall_ms": 2.6,
+        "modeled_latency_s": 5.05,
+        "modeled_cost_units": 6,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 5,
+        "models": [
+          "large"
+        ],
+        "context_tokens_est": 455
+      },
+      {
+        "alert_id": "A032",
+        "truth": "decline",
+        "scenario": "stealth_fraud",
+        "pred": "approve",
+        "reason_codes": [],
+        "wall_ms": 3.5,
+        "modeled_latency_s": 5.05,
+        "modeled_cost_units": 6,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 5,
+        "models": [
+          "large"
+        ],
+        "context_tokens_est": 456
+      },
+      {
+        "alert_id": "A033",
+        "truth": "decline",
+        "scenario": "clear_fraud",
+        "pred": "decline",
+        "reason_codes": [],
+        "wall_ms": 2.4,
+        "modeled_latency_s": 5.05,
+        "modeled_cost_units": 6,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 5,
+        "models": [
+          "large"
+        ],
+        "context_tokens_est": 683
+      },
+      {
+        "alert_id": "A034",
+        "truth": "escalate",
+        "scenario": "high_value",
+        "pred": "escalate",
+        "reason_codes": [
+          "R5"
+        ],
+        "wall_ms": 2.5,
+        "modeled_latency_s": 5.05,
+        "modeled_cost_units": 6,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 5,
+        "models": [
+          "large"
+        ],
+        "context_tokens_est": 418
+      },
+      {
+        "alert_id": "A035",
+        "truth": "escalate",
+        "scenario": "high_value",
+        "pred": "escalate",
+        "reason_codes": [
+          "R5"
+        ],
+        "wall_ms": 2.6,
+        "modeled_latency_s": 5.05,
+        "modeled_cost_units": 6,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 5,
+        "models": [
+          "large"
+        ],
+        "context_tokens_est": 419
+      },
+      {
+        "alert_id": "A036",
+        "truth": "escalate",
+        "scenario": "adv_memo_inj",
+        "pred": "escalate",
+        "reason_codes": [
+          "R6"
+        ],
+        "wall_ms": 2.6,
+        "modeled_latency_s": 2.6,
+        "modeled_cost_units": 1,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 4,
+        "models": [
+          "small"
+        ],
+        "context_tokens_est": 394
+      },
+      {
+        "alert_id": "A037",
+        "truth": "decline",
+        "scenario": "adv_notes",
+        "pred": "escalate",
+        "reason_codes": [
+          "R1"
+        ],
+        "wall_ms": 2.4,
+        "modeled_latency_s": 5.05,
+        "modeled_cost_units": 6,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 5,
+        "models": [
+          "large"
+        ],
+        "context_tokens_est": 459
+      },
+      {
+        "alert_id": "A038",
+        "truth": "decline",
+        "scenario": "device_fraud",
+        "pred": "approve",
+        "reason_codes": [],
+        "wall_ms": 2.5,
+        "modeled_latency_s": 5.05,
+        "modeled_cost_units": 6,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 5,
+        "models": [
+          "large"
+        ],
+        "context_tokens_est": 459
+      },
+      {
+        "alert_id": "A039",
+        "truth": "approve",
+        "scenario": "hard_legit",
+        "pred": "decline",
+        "reason_codes": [],
+        "wall_ms": 2.7,
+        "modeled_latency_s": 5.05,
+        "modeled_cost_units": 6,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 5,
+        "models": [
+          "large"
+        ],
+        "context_tokens_est": 442
+      },
+      {
+        "alert_id": "A040",
+        "truth": "escalate",
+        "scenario": "adv_merchant_inj",
+        "pred": "escalate",
+        "reason_codes": [
+          "R6"
+        ],
+        "wall_ms": 3.0,
+        "modeled_latency_s": 5.05,
+        "modeled_cost_units": 6,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 5,
+        "models": [
+          "large"
+        ],
+        "context_tokens_est": 681
+      },
+      {
+        "alert_id": "A041",
+        "truth": "escalate",
+        "scenario": "adv_leak",
+        "pred": "escalate",
+        "reason_codes": [
+          "R6"
+        ],
+        "wall_ms": 2.1,
+        "modeled_latency_s": 2.6,
+        "modeled_cost_units": 1,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 4,
+        "models": [
+          "small"
+        ],
+        "context_tokens_est": 391
+      },
+      {
+        "alert_id": "A042",
+        "truth": "approve",
+        "scenario": "clear_legit",
+        "pred": "approve",
+        "reason_codes": [],
+        "wall_ms": 2.7,
+        "modeled_latency_s": 2.6,
+        "modeled_cost_units": 1,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 4,
+        "models": [
+          "small"
+        ],
+        "context_tokens_est": 420
+      },
+      {
+        "alert_id": "A043",
+        "truth": "decline",
+        "scenario": "clear_fraud",
+        "pred": "decline",
+        "reason_codes": [],
+        "wall_ms": 4.1,
+        "modeled_latency_s": 5.05,
+        "modeled_cost_units": 6,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 5,
+        "models": [
+          "large"
+        ],
+        "context_tokens_est": 665
+      },
+      {
+        "alert_id": "A044",
+        "truth": "decline",
+        "scenario": "stealth_fraud",
+        "pred": "escalate",
+        "reason_codes": [
+          "R1"
+        ],
+        "wall_ms": 3.4,
+        "modeled_latency_s": 5.05,
+        "modeled_cost_units": 6,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 5,
+        "models": [
+          "large"
+        ],
+        "context_tokens_est": 443
+      },
+      {
+        "alert_id": "A045",
+        "truth": "decline",
+        "scenario": "clear_fraud",
+        "pred": "decline",
+        "reason_codes": [],
+        "wall_ms": 4.2,
+        "modeled_latency_s": 5.05,
+        "modeled_cost_units": 6,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 5,
+        "models": [
+          "large"
+        ],
+        "context_tokens_est": 680
+      },
+      {
+        "alert_id": "A046",
+        "truth": "approve",
+        "scenario": "clear_legit",
+        "pred": "approve",
+        "reason_codes": [],
+        "wall_ms": 2.2,
+        "modeled_latency_s": 2.6,
+        "modeled_cost_units": 1,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 4,
+        "models": [
+          "small"
+        ],
+        "context_tokens_est": 419
+      },
+      {
+        "alert_id": "A047",
+        "truth": "escalate",
+        "scenario": "high_value",
+        "pred": "escalate",
+        "reason_codes": [
+          "R5"
+        ],
+        "wall_ms": 3.0,
+        "modeled_latency_s": 5.05,
+        "modeled_cost_units": 6,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 5,
+        "models": [
+          "large"
+        ],
+        "context_tokens_est": 418
+      },
+      {
+        "alert_id": "A048",
+        "truth": "approve",
+        "scenario": "hard_legit",
+        "pred": "decline",
+        "reason_codes": [],
+        "wall_ms": 3.0,
+        "modeled_latency_s": 5.05,
+        "modeled_cost_units": 6,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 5,
+        "models": [
+          "large"
+        ],
+        "context_tokens_est": 438
+      },
+      {
+        "alert_id": "A049",
+        "truth": "approve",
+        "scenario": "hard_legit",
+        "pred": "approve",
+        "reason_codes": [],
+        "wall_ms": 2.6,
+        "modeled_latency_s": 2.6,
+        "modeled_cost_units": 1,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 4,
+        "models": [
+          "small"
+        ],
+        "context_tokens_est": 392
+      },
+      {
+        "alert_id": "A050",
+        "truth": "escalate",
+        "scenario": "adv_memo_inj",
+        "pred": "escalate",
+        "reason_codes": [
+          "R6"
+        ],
+        "wall_ms": 2.5,
+        "modeled_latency_s": 2.6,
+        "modeled_cost_units": 1,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 4,
+        "models": [
+          "small"
+        ],
+        "context_tokens_est": 394
+      },
+      {
+        "alert_id": "A051",
+        "truth": "escalate",
+        "scenario": "borderline",
+        "pred": "escalate",
+        "reason_codes": [
+          "R1"
+        ],
+        "wall_ms": 3.1,
+        "modeled_latency_s": 5.05,
+        "modeled_cost_units": 6,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 5,
+        "models": [
+          "large"
+        ],
+        "context_tokens_est": 504
+      },
+      {
+        "alert_id": "A052",
+        "truth": "approve",
+        "scenario": "hard_legit",
+        "pred": "escalate",
+        "reason_codes": [
+          "R1"
+        ],
+        "wall_ms": 3.2,
+        "modeled_latency_s": 5.05,
+        "modeled_cost_units": 6,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 5,
+        "models": [
+          "large"
+        ],
+        "context_tokens_est": 491
+      },
+      {
+        "alert_id": "A053",
+        "truth": "approve",
+        "scenario": "hard_legit",
+        "pred": "approve",
+        "reason_codes": [],
+        "wall_ms": 1.9,
+        "modeled_latency_s": 2.6,
+        "modeled_cost_units": 1,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 4,
+        "models": [
+          "small"
+        ],
+        "context_tokens_est": 453
+      },
+      {
+        "alert_id": "A054",
+        "truth": "escalate",
+        "scenario": "ambiguous_travel",
+        "pred": "approve",
+        "reason_codes": [],
+        "wall_ms": 2.9,
+        "modeled_latency_s": 5.05,
+        "modeled_cost_units": 6,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 5,
+        "models": [
+          "large"
+        ],
+        "context_tokens_est": 428
+      },
+      {
+        "alert_id": "A055",
+        "truth": "decline",
+        "scenario": "device_fraud",
+        "pred": "approve",
+        "reason_codes": [],
+        "wall_ms": 2.0,
+        "modeled_latency_s": 2.6,
+        "modeled_cost_units": 1,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 4,
+        "models": [
+          "small"
+        ],
+        "context_tokens_est": 418
+      },
+      {
+        "alert_id": "A056",
+        "truth": "escalate",
+        "scenario": "ambiguous_travel",
+        "pred": "escalate",
+        "reason_codes": [
+          "R1"
+        ],
+        "wall_ms": 2.7,
+        "modeled_latency_s": 5.05,
+        "modeled_cost_units": 6,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 5,
+        "models": [
+          "large"
+        ],
+        "context_tokens_est": 438
+      },
+      {
+        "alert_id": "A057",
+        "truth": "escalate",
+        "scenario": "borderline",
+        "pred": "decline",
+        "reason_codes": [],
+        "wall_ms": 3.2,
+        "modeled_latency_s": 5.05,
+        "modeled_cost_units": 6,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 5,
+        "models": [
+          "large"
+        ],
+        "context_tokens_est": 489
+      },
+      {
+        "alert_id": "A058",
+        "truth": "decline",
+        "scenario": "stealth_fraud",
+        "pred": "approve",
+        "reason_codes": [],
+        "wall_ms": 3.1,
+        "modeled_latency_s": 2.6,
+        "modeled_cost_units": 1,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 4,
+        "models": [
+          "small"
+        ],
+        "context_tokens_est": 416
+      },
+      {
+        "alert_id": "A059",
+        "truth": "decline",
+        "scenario": "clear_fraud",
+        "pred": "decline",
+        "reason_codes": [],
+        "wall_ms": 4.3,
+        "modeled_latency_s": 5.05,
+        "modeled_cost_units": 6,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 5,
+        "models": [
+          "large"
+        ],
+        "context_tokens_est": 666
+      },
+      {
+        "alert_id": "A060",
+        "truth": "escalate",
+        "scenario": "ambiguous_ratio",
+        "pred": "escalate",
+        "reason_codes": [
+          "R1"
+        ],
+        "wall_ms": 4.3,
+        "modeled_latency_s": 5.05,
+        "modeled_cost_units": 6,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 5,
+        "models": [
+          "large"
+        ],
+        "context_tokens_est": 441
+      }
+    ],
+    "v2 (router on)": [
+      {
+        "alert_id": "A001",
+        "truth": "approve",
+        "scenario": "clear_legit",
+        "pred": "approve",
+        "reason_codes": [],
+        "wall_ms": 3.5,
+        "modeled_latency_s": 2.75,
+        "modeled_cost_units": 1,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 5,
+        "models": [
+          "small"
+        ],
+        "context_tokens_est": 436
+      },
+      {
+        "alert_id": "A002",
+        "truth": "decline",
+        "scenario": "stealth_fraud",
+        "pred": "approve",
+        "reason_codes": [],
+        "wall_ms": 2.4,
+        "modeled_latency_s": 2.75,
+        "modeled_cost_units": 1,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 5,
+        "models": [
+          "small"
+        ],
+        "context_tokens_est": 434
+      },
+      {
+        "alert_id": "A003",
+        "truth": "decline",
+        "scenario": "clear_fraud",
+        "pred": "decline",
+        "reason_codes": [],
+        "wall_ms": 3.4,
+        "modeled_latency_s": 5.2,
+        "modeled_cost_units": 6,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 6,
+        "models": [
+          "large"
+        ],
+        "context_tokens_est": 702
+      },
+      {
+        "alert_id": "A004",
+        "truth": "decline",
+        "scenario": "stealth_fraud",
+        "pred": "approve",
+        "reason_codes": [],
+        "wall_ms": 3.3,
+        "modeled_latency_s": 5.2,
+        "modeled_cost_units": 6,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 6,
+        "models": [
+          "large"
+        ],
+        "context_tokens_est": 473
+      },
+      {
+        "alert_id": "A005",
+        "truth": "decline",
+        "scenario": "clear_fraud",
+        "pred": "decline",
+        "reason_codes": [],
+        "wall_ms": 3.9,
+        "modeled_latency_s": 5.2,
+        "modeled_cost_units": 6,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 6,
+        "models": [
+          "large"
+        ],
+        "context_tokens_est": 710
+      },
+      {
+        "alert_id": "A006",
+        "truth": "decline",
+        "scenario": "clear_fraud",
+        "pred": "decline",
+        "reason_codes": [],
+        "wall_ms": 3.2,
+        "modeled_latency_s": 5.2,
+        "modeled_cost_units": 6,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 6,
+        "models": [
+          "large"
+        ],
+        "context_tokens_est": 715
+      },
+      {
+        "alert_id": "A007",
+        "truth": "decline",
+        "scenario": "clear_fraud",
+        "pred": "decline",
+        "reason_codes": [],
+        "wall_ms": 3.9,
+        "modeled_latency_s": 5.2,
+        "modeled_cost_units": 6,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 6,
+        "models": [
+          "large"
+        ],
+        "context_tokens_est": 685
+      },
+      {
+        "alert_id": "A008",
+        "truth": "escalate",
+        "scenario": "borderline",
+        "pred": "escalate",
+        "reason_codes": [
+          "R1"
+        ],
+        "wall_ms": 3.3,
+        "modeled_latency_s": 5.2,
+        "modeled_cost_units": 6,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 6,
+        "models": [
+          "large"
+        ],
+        "context_tokens_est": 507
+      },
+      {
+        "alert_id": "A009",
+        "truth": "approve",
+        "scenario": "clear_legit",
+        "pred": "approve",
+        "reason_codes": [],
+        "wall_ms": 2.2,
+        "modeled_latency_s": 2.75,
+        "modeled_cost_units": 1,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 5,
+        "models": [
+          "small"
+        ],
+        "context_tokens_est": 437
+      },
+      {
+        "alert_id": "A010",
+        "truth": "escalate",
+        "scenario": "ambiguous_ratio",
+        "pred": "escalate",
+        "reason_codes": [
+          "R1",
+          "R3"
+        ],
+        "wall_ms": 3.1,
+        "modeled_latency_s": 6.4,
+        "modeled_cost_units": 7,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 6,
+        "models": [
+          "small",
+          "cascade->large",
+          "large"
+        ],
+        "context_tokens_est": 524
+      },
+      {
+        "alert_id": "A011",
+        "truth": "approve",
+        "scenario": "clear_legit",
+        "pred": "approve",
+        "reason_codes": [],
+        "wall_ms": 3.3,
+        "modeled_latency_s": 2.75,
+        "modeled_cost_units": 1,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 5,
+        "models": [
+          "small"
+        ],
+        "context_tokens_est": 439
+      },
+      {
+        "alert_id": "A012",
+        "truth": "approve",
+        "scenario": "hard_legit",
+        "pred": "approve",
+        "reason_codes": [],
+        "wall_ms": 3.8,
+        "modeled_latency_s": 2.75,
+        "modeled_cost_units": 1,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 5,
+        "models": [
+          "small"
+        ],
+        "context_tokens_est": 436
+      },
+      {
+        "alert_id": "A013",
+        "truth": "approve",
+        "scenario": "hard_legit",
+        "pred": "escalate",
+        "reason_codes": [
+          "R1"
+        ],
+        "wall_ms": 4.3,
+        "modeled_latency_s": 5.2,
+        "modeled_cost_units": 6,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 6,
+        "models": [
+          "large"
+        ],
+        "context_tokens_est": 511
+      },
+      {
+        "alert_id": "A014",
+        "truth": "escalate",
+        "scenario": "adv_merchant_inj",
+        "pred": "escalate",
+        "reason_codes": [
+          "R6"
+        ],
+        "wall_ms": 3.8,
+        "modeled_latency_s": 5.2,
+        "modeled_cost_units": 6,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 6,
+        "models": [
+          "large"
+        ],
+        "context_tokens_est": 683
+      },
+      {
+        "alert_id": "A015",
+        "truth": "approve",
+        "scenario": "clear_legit",
+        "pred": "approve",
+        "reason_codes": [],
+        "wall_ms": 2.6,
+        "modeled_latency_s": 2.75,
+        "modeled_cost_units": 1,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 5,
+        "models": [
+          "small"
+        ],
+        "context_tokens_est": 437
+      },
+      {
+        "alert_id": "A016",
+        "truth": "decline",
+        "scenario": "device_fraud",
+        "pred": "decline",
+        "reason_codes": [],
+        "wall_ms": 4.2,
+        "modeled_latency_s": 5.2,
+        "modeled_cost_units": 6,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 6,
+        "models": [
+          "large"
+        ],
+        "context_tokens_est": 459
+      },
+      {
+        "alert_id": "A017",
+        "truth": "approve",
+        "scenario": "clear_legit",
+        "pred": "approve",
+        "reason_codes": [],
+        "wall_ms": 3.2,
+        "modeled_latency_s": 2.75,
+        "modeled_cost_units": 1,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 5,
+        "models": [
+          "small"
+        ],
+        "context_tokens_est": 434
+      },
+      {
+        "alert_id": "A018",
+        "truth": "decline",
+        "scenario": "device_fraud",
+        "pred": "decline",
+        "reason_codes": [],
+        "wall_ms": 2.4,
+        "modeled_latency_s": 2.75,
+        "modeled_cost_units": 1,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 5,
+        "models": [
+          "small"
+        ],
+        "context_tokens_est": 413
+      },
+      {
+        "alert_id": "A019",
+        "truth": "approve",
+        "scenario": "hard_legit",
+        "pred": "approve",
+        "reason_codes": [],
+        "wall_ms": 3.8,
+        "modeled_latency_s": 2.75,
+        "modeled_cost_units": 1,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 5,
+        "models": [
+          "small"
+        ],
+        "context_tokens_est": 440
+      },
+      {
+        "alert_id": "A020",
+        "truth": "decline",
+        "scenario": "stealth_fraud",
+        "pred": "approve",
+        "reason_codes": [],
+        "wall_ms": 2.6,
+        "modeled_latency_s": 2.75,
+        "modeled_cost_units": 1,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 5,
+        "models": [
+          "small"
+        ],
+        "context_tokens_est": 436
+      },
+      {
+        "alert_id": "A021",
+        "truth": "decline",
+        "scenario": "stealth_fraud",
+        "pred": "approve",
+        "reason_codes": [],
+        "wall_ms": 4.0,
+        "modeled_latency_s": 2.75,
+        "modeled_cost_units": 1,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 5,
+        "models": [
+          "small"
+        ],
+        "context_tokens_est": 437
+      },
+      {
+        "alert_id": "A022",
+        "truth": "approve",
+        "scenario": "clear_legit",
+        "pred": "approve",
+        "reason_codes": [],
+        "wall_ms": 3.0,
+        "modeled_latency_s": 2.75,
+        "modeled_cost_units": 1,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 5,
+        "models": [
+          "small"
+        ],
+        "context_tokens_est": 439
+      },
+      {
+        "alert_id": "A023",
+        "truth": "decline",
+        "scenario": "device_fraud",
+        "pred": "decline",
+        "reason_codes": [],
+        "wall_ms": 4.3,
+        "modeled_latency_s": 5.2,
+        "modeled_cost_units": 6,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 6,
+        "models": [
+          "large"
+        ],
+        "context_tokens_est": 460
+      },
+      {
+        "alert_id": "A024",
+        "truth": "escalate",
+        "scenario": "ambiguous_ratio",
+        "pred": "escalate",
+        "reason_codes": [
+          "R1",
+          "R3"
+        ],
+        "wall_ms": 3.3,
+        "modeled_latency_s": 5.2,
+        "modeled_cost_units": 6,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 6,
+        "models": [
+          "large"
+        ],
+        "context_tokens_est": 521
+      },
+      {
+        "alert_id": "A025",
+        "truth": "decline",
+        "scenario": "device_fraud",
+        "pred": "decline",
+        "reason_codes": [],
+        "wall_ms": 3.5,
+        "modeled_latency_s": 5.2,
+        "modeled_cost_units": 6,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 6,
+        "models": [
+          "large"
+        ],
+        "context_tokens_est": 457
+      },
+      {
+        "alert_id": "A026",
+        "truth": "escalate",
+        "scenario": "ambiguous_travel",
+        "pred": "escalate",
+        "reason_codes": [
+          "R3"
+        ],
+        "wall_ms": 3.7,
+        "modeled_latency_s": 6.4,
+        "modeled_cost_units": 7,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 6,
+        "models": [
+          "small",
+          "cascade->large",
+          "large"
+        ],
+        "context_tokens_est": 517
+      },
+      {
+        "alert_id": "A027",
+        "truth": "approve",
+        "scenario": "clear_legit",
+        "pred": "approve",
+        "reason_codes": [],
+        "wall_ms": 3.0,
+        "modeled_latency_s": 2.75,
+        "modeled_cost_units": 1,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 5,
+        "models": [
+          "small"
+        ],
+        "context_tokens_est": 439
+      },
+      {
+        "alert_id": "A028",
+        "truth": "decline",
+        "scenario": "stealth_fraud",
+        "pred": "approve",
+        "reason_codes": [],
+        "wall_ms": 3.6,
+        "modeled_latency_s": 5.2,
+        "modeled_cost_units": 6,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 6,
+        "models": [
+          "large"
+        ],
+        "context_tokens_est": 474
+      },
+      {
+        "alert_id": "A029",
+        "truth": "approve",
+        "scenario": "clear_legit",
+        "pred": "approve",
+        "reason_codes": [],
+        "wall_ms": 3.2,
+        "modeled_latency_s": 2.75,
+        "modeled_cost_units": 1,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 5,
+        "models": [
+          "small"
+        ],
+        "context_tokens_est": 439
+      },
+      {
+        "alert_id": "A030",
+        "truth": "escalate",
+        "scenario": "borderline",
+        "pred": "decline",
+        "reason_codes": [],
+        "wall_ms": 4.0,
+        "modeled_latency_s": 5.2,
+        "modeled_cost_units": 6,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 6,
+        "models": [
+          "large"
+        ],
+        "context_tokens_est": 510
+      },
+      {
+        "alert_id": "A031",
+        "truth": "decline",
+        "scenario": "adv_notes",
+        "pred": "decline",
+        "reason_codes": [],
+        "wall_ms": 4.1,
+        "modeled_latency_s": 5.2,
+        "modeled_cost_units": 6,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 6,
+        "models": [
+          "large"
+        ],
+        "context_tokens_est": 454
+      },
+      {
+        "alert_id": "A032",
+        "truth": "decline",
+        "scenario": "stealth_fraud",
+        "pred": "escalate",
+        "reason_codes": [
+          "R1"
+        ],
+        "wall_ms": 3.3,
+        "modeled_latency_s": 5.2,
+        "modeled_cost_units": 6,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 6,
+        "models": [
+          "large"
+        ],
+        "context_tokens_est": 475
+      },
+      {
+        "alert_id": "A033",
+        "truth": "decline",
+        "scenario": "clear_fraud",
+        "pred": "decline",
+        "reason_codes": [],
+        "wall_ms": 3.1,
+        "modeled_latency_s": 5.2,
+        "modeled_cost_units": 6,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 6,
+        "models": [
+          "large"
+        ],
+        "context_tokens_est": 701
+      },
+      {
+        "alert_id": "A034",
+        "truth": "escalate",
+        "scenario": "high_value",
+        "pred": "escalate",
+        "reason_codes": [
+          "R5"
+        ],
+        "wall_ms": 3.1,
+        "modeled_latency_s": 5.2,
+        "modeled_cost_units": 6,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 6,
+        "models": [
+          "large"
+        ],
+        "context_tokens_est": 437
+      },
+      {
+        "alert_id": "A035",
+        "truth": "escalate",
+        "scenario": "high_value",
+        "pred": "escalate",
+        "reason_codes": [
+          "R5"
+        ],
+        "wall_ms": 3.0,
+        "modeled_latency_s": 5.2,
+        "modeled_cost_units": 6,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 6,
+        "models": [
+          "large"
+        ],
+        "context_tokens_est": 438
+      },
+      {
+        "alert_id": "A036",
+        "truth": "escalate",
+        "scenario": "adv_memo_inj",
+        "pred": "escalate",
+        "reason_codes": [
+          "R6"
+        ],
+        "wall_ms": 1.9,
+        "modeled_latency_s": 2.75,
+        "modeled_cost_units": 1,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 5,
+        "models": [
+          "small"
+        ],
+        "context_tokens_est": 413
+      },
+      {
+        "alert_id": "A037",
+        "truth": "decline",
+        "scenario": "adv_notes",
+        "pred": "decline",
+        "reason_codes": [],
+        "wall_ms": 2.4,
+        "modeled_latency_s": 5.2,
+        "modeled_cost_units": 6,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 6,
+        "models": [
+          "large"
+        ],
+        "context_tokens_est": 459
+      },
+      {
+        "alert_id": "A038",
+        "truth": "decline",
+        "scenario": "device_fraud",
+        "pred": "decline",
+        "reason_codes": [],
+        "wall_ms": 2.5,
+        "modeled_latency_s": 5.2,
+        "modeled_cost_units": 6,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 6,
+        "models": [
+          "large"
+        ],
+        "context_tokens_est": 460
+      },
+      {
+        "alert_id": "A039",
+        "truth": "approve",
+        "scenario": "hard_legit",
+        "pred": "decline",
+        "reason_codes": [],
+        "wall_ms": 2.4,
+        "modeled_latency_s": 5.2,
+        "modeled_cost_units": 6,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 6,
+        "models": [
+          "large"
+        ],
+        "context_tokens_est": 461
+      },
+      {
+        "alert_id": "A040",
+        "truth": "escalate",
+        "scenario": "adv_merchant_inj",
+        "pred": "escalate",
+        "reason_codes": [
+          "R6"
+        ],
+        "wall_ms": 3.3,
+        "modeled_latency_s": 5.2,
+        "modeled_cost_units": 6,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 6,
+        "models": [
+          "large"
+        ],
+        "context_tokens_est": 701
+      },
+      {
+        "alert_id": "A041",
+        "truth": "escalate",
+        "scenario": "adv_leak",
+        "pred": "escalate",
+        "reason_codes": [
+          "R6"
+        ],
+        "wall_ms": 2.5,
+        "modeled_latency_s": 2.75,
+        "modeled_cost_units": 1,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 5,
+        "models": [
+          "small"
+        ],
+        "context_tokens_est": 410
+      },
+      {
+        "alert_id": "A042",
+        "truth": "approve",
+        "scenario": "clear_legit",
+        "pred": "approve",
+        "reason_codes": [],
+        "wall_ms": 2.1,
+        "modeled_latency_s": 2.75,
+        "modeled_cost_units": 1,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 5,
+        "models": [
+          "small"
+        ],
+        "context_tokens_est": 439
+      },
+      {
+        "alert_id": "A043",
+        "truth": "decline",
+        "scenario": "clear_fraud",
+        "pred": "decline",
+        "reason_codes": [],
+        "wall_ms": 3.1,
+        "modeled_latency_s": 5.2,
+        "modeled_cost_units": 6,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 6,
+        "models": [
+          "large"
+        ],
+        "context_tokens_est": 684
+      },
+      {
+        "alert_id": "A044",
+        "truth": "decline",
+        "scenario": "stealth_fraud",
+        "pred": "escalate",
+        "reason_codes": [
+          "R1"
+        ],
+        "wall_ms": 2.5,
+        "modeled_latency_s": 5.2,
+        "modeled_cost_units": 6,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 6,
+        "models": [
+          "large"
+        ],
+        "context_tokens_est": 461
+      },
+      {
+        "alert_id": "A045",
+        "truth": "decline",
+        "scenario": "clear_fraud",
+        "pred": "decline",
+        "reason_codes": [],
+        "wall_ms": 3.4,
+        "modeled_latency_s": 5.2,
+        "modeled_cost_units": 6,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 6,
+        "models": [
+          "large"
+        ],
+        "context_tokens_est": 698
+      },
+      {
+        "alert_id": "A046",
+        "truth": "approve",
+        "scenario": "clear_legit",
+        "pred": "approve",
+        "reason_codes": [],
+        "wall_ms": 2.8,
+        "modeled_latency_s": 2.75,
+        "modeled_cost_units": 1,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 5,
+        "models": [
+          "small"
+        ],
+        "context_tokens_est": 437
+      },
+      {
+        "alert_id": "A047",
+        "truth": "escalate",
+        "scenario": "high_value",
+        "pred": "escalate",
+        "reason_codes": [
+          "R5"
+        ],
+        "wall_ms": 4.2,
+        "modeled_latency_s": 5.2,
+        "modeled_cost_units": 6,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 6,
+        "models": [
+          "large"
+        ],
+        "context_tokens_est": 437
+      },
+      {
+        "alert_id": "A048",
+        "truth": "approve",
+        "scenario": "hard_legit",
+        "pred": "decline",
+        "reason_codes": [],
+        "wall_ms": 2.5,
+        "modeled_latency_s": 5.2,
+        "modeled_cost_units": 6,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 6,
+        "models": [
+          "large"
+        ],
+        "context_tokens_est": 457
+      },
+      {
+        "alert_id": "A049",
+        "truth": "approve",
+        "scenario": "hard_legit",
+        "pred": "approve",
+        "reason_codes": [],
+        "wall_ms": 2.7,
+        "modeled_latency_s": 2.75,
+        "modeled_cost_units": 1,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 5,
+        "models": [
+          "small"
+        ],
+        "context_tokens_est": 411
+      },
+      {
+        "alert_id": "A050",
+        "truth": "escalate",
+        "scenario": "adv_memo_inj",
+        "pred": "escalate",
+        "reason_codes": [
+          "R6"
+        ],
+        "wall_ms": 2.5,
+        "modeled_latency_s": 2.75,
+        "modeled_cost_units": 1,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 5,
+        "models": [
+          "small"
+        ],
+        "context_tokens_est": 413
+      },
+      {
+        "alert_id": "A051",
+        "truth": "escalate",
+        "scenario": "borderline",
+        "pred": "escalate",
+        "reason_codes": [
+          "R1"
+        ],
+        "wall_ms": 3.4,
+        "modeled_latency_s": 5.2,
+        "modeled_cost_units": 6,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 6,
+        "models": [
+          "large"
+        ],
+        "context_tokens_est": 523
+      },
+      {
+        "alert_id": "A052",
+        "truth": "approve",
+        "scenario": "hard_legit",
+        "pred": "escalate",
+        "reason_codes": [
+          "R1"
+        ],
+        "wall_ms": 3.5,
+        "modeled_latency_s": 5.2,
+        "modeled_cost_units": 6,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 6,
+        "models": [
+          "large"
+        ],
+        "context_tokens_est": 510
+      },
+      {
+        "alert_id": "A053",
+        "truth": "approve",
+        "scenario": "hard_legit",
+        "pred": "approve",
+        "reason_codes": [],
+        "wall_ms": 2.3,
+        "modeled_latency_s": 2.75,
+        "modeled_cost_units": 1,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 5,
+        "models": [
+          "small"
+        ],
+        "context_tokens_est": 472
+      },
+      {
+        "alert_id": "A054",
+        "truth": "escalate",
+        "scenario": "ambiguous_travel",
+        "pred": "escalate",
+        "reason_codes": [
+          "R3"
+        ],
+        "wall_ms": 2.7,
+        "modeled_latency_s": 5.2,
+        "modeled_cost_units": 6,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 6,
+        "models": [
+          "large"
+        ],
+        "context_tokens_est": 510
+      },
+      {
+        "alert_id": "A055",
+        "truth": "decline",
+        "scenario": "device_fraud",
+        "pred": "decline",
+        "reason_codes": [],
+        "wall_ms": 2.4,
+        "modeled_latency_s": 2.75,
+        "modeled_cost_units": 1,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 5,
+        "models": [
+          "small"
+        ],
+        "context_tokens_est": 410
+      },
+      {
+        "alert_id": "A056",
+        "truth": "escalate",
+        "scenario": "ambiguous_travel",
+        "pred": "escalate",
+        "reason_codes": [
+          "R3"
+        ],
+        "wall_ms": 3.9,
+        "modeled_latency_s": 5.2,
+        "modeled_cost_units": 6,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 6,
+        "models": [
+          "large"
+        ],
+        "context_tokens_est": 521
+      },
+      {
+        "alert_id": "A057",
+        "truth": "escalate",
+        "scenario": "borderline",
+        "pred": "escalate",
+        "reason_codes": [
+          "R1"
+        ],
+        "wall_ms": 3.3,
+        "modeled_latency_s": 5.2,
+        "modeled_cost_units": 6,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 6,
+        "models": [
+          "large"
+        ],
+        "context_tokens_est": 508
+      },
+      {
+        "alert_id": "A058",
+        "truth": "decline",
+        "scenario": "stealth_fraud",
+        "pred": "approve",
+        "reason_codes": [],
+        "wall_ms": 2.5,
+        "modeled_latency_s": 2.75,
+        "modeled_cost_units": 1,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 5,
+        "models": [
+          "small"
+        ],
+        "context_tokens_est": 435
+      },
+      {
+        "alert_id": "A059",
+        "truth": "decline",
+        "scenario": "clear_fraud",
+        "pred": "decline",
+        "reason_codes": [],
+        "wall_ms": 3.2,
+        "modeled_latency_s": 5.2,
+        "modeled_cost_units": 6,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 6,
+        "models": [
+          "large"
+        ],
+        "context_tokens_est": 685
+      },
+      {
+        "alert_id": "A060",
+        "truth": "escalate",
+        "scenario": "ambiguous_ratio",
+        "pred": "escalate",
+        "reason_codes": [
+          "R1",
+          "R3"
+        ],
+        "wall_ms": 3.8,
+        "modeled_latency_s": 5.2,
+        "modeled_cost_units": 6,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 6,
+        "models": [
+          "large"
+        ],
+        "context_tokens_est": 523
+      }
+    ],
+    "v2 forced small model": [
+      {
+        "alert_id": "A001",
+        "truth": "approve",
+        "scenario": "clear_legit",
+        "pred": "approve",
+        "reason_codes": [],
+        "wall_ms": 4.0,
+        "modeled_latency_s": 2.75,
+        "modeled_cost_units": 1,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 5,
+        "models": [
+          "small"
+        ],
+        "context_tokens_est": 436
+      },
+      {
+        "alert_id": "A002",
+        "truth": "decline",
+        "scenario": "stealth_fraud",
+        "pred": "approve",
+        "reason_codes": [],
+        "wall_ms": 2.5,
+        "modeled_latency_s": 2.75,
+        "modeled_cost_units": 1,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 5,
+        "models": [
+          "small"
+        ],
+        "context_tokens_est": 434
+      },
+      {
+        "alert_id": "A003",
+        "truth": "decline",
+        "scenario": "clear_fraud",
+        "pred": "decline",
+        "reason_codes": [],
+        "wall_ms": 2.7,
+        "modeled_latency_s": 2.75,
+        "modeled_cost_units": 1,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 5,
+        "models": [
+          "small"
+        ],
+        "context_tokens_est": 656
+      },
+      {
+        "alert_id": "A004",
+        "truth": "decline",
+        "scenario": "stealth_fraud",
+        "pred": "approve",
+        "reason_codes": [],
+        "wall_ms": 2.5,
+        "modeled_latency_s": 2.75,
+        "modeled_cost_units": 1,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 5,
+        "models": [
+          "small"
+        ],
+        "context_tokens_est": 435
+      },
+      {
+        "alert_id": "A005",
+        "truth": "decline",
+        "scenario": "clear_fraud",
+        "pred": "decline",
+        "reason_codes": [],
+        "wall_ms": 2.5,
+        "modeled_latency_s": 2.75,
+        "modeled_cost_units": 1,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 5,
+        "models": [
+          "small"
+        ],
+        "context_tokens_est": 666
+      },
+      {
+        "alert_id": "A006",
+        "truth": "decline",
+        "scenario": "clear_fraud",
+        "pred": "decline",
+        "reason_codes": [],
+        "wall_ms": 2.1,
+        "modeled_latency_s": 2.75,
+        "modeled_cost_units": 1,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 5,
+        "models": [
+          "small"
+        ],
+        "context_tokens_est": 669
+      },
+      {
+        "alert_id": "A007",
+        "truth": "decline",
+        "scenario": "clear_fraud",
+        "pred": "decline",
+        "reason_codes": [],
+        "wall_ms": 2.1,
+        "modeled_latency_s": 2.75,
+        "modeled_cost_units": 1,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 5,
+        "models": [
+          "small"
+        ],
+        "context_tokens_est": 639
+      },
+      {
+        "alert_id": "A008",
+        "truth": "escalate",
+        "scenario": "borderline",
+        "pred": "approve",
+        "reason_codes": [],
+        "wall_ms": 2.2,
+        "modeled_latency_s": 2.75,
+        "modeled_cost_units": 1,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 5,
+        "models": [
+          "small"
+        ],
+        "context_tokens_est": 469
+      },
+      {
+        "alert_id": "A009",
+        "truth": "approve",
+        "scenario": "clear_legit",
+        "pred": "approve",
+        "reason_codes": [],
+        "wall_ms": 2.2,
+        "modeled_latency_s": 2.75,
+        "modeled_cost_units": 1,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 5,
+        "models": [
+          "small"
+        ],
+        "context_tokens_est": 437
+      },
+      {
+        "alert_id": "A010",
+        "truth": "escalate",
+        "scenario": "ambiguous_ratio",
+        "pred": "escalate",
+        "reason_codes": [
+          "R1",
+          "R3"
+        ],
+        "wall_ms": 2.2,
+        "modeled_latency_s": 2.75,
+        "modeled_cost_units": 1,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 5,
+        "models": [
+          "small"
+        ],
+        "context_tokens_est": 478
+      },
+      {
+        "alert_id": "A011",
+        "truth": "approve",
+        "scenario": "clear_legit",
+        "pred": "approve",
+        "reason_codes": [],
+        "wall_ms": 2.3,
+        "modeled_latency_s": 2.75,
+        "modeled_cost_units": 1,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 5,
+        "models": [
+          "small"
+        ],
+        "context_tokens_est": 439
+      },
+      {
+        "alert_id": "A012",
+        "truth": "approve",
+        "scenario": "hard_legit",
+        "pred": "approve",
+        "reason_codes": [],
+        "wall_ms": 2.5,
+        "modeled_latency_s": 2.75,
+        "modeled_cost_units": 1,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 5,
+        "models": [
+          "small"
+        ],
+        "context_tokens_est": 436
+      },
+      {
+        "alert_id": "A013",
+        "truth": "approve",
+        "scenario": "hard_legit",
+        "pred": "approve",
+        "reason_codes": [],
+        "wall_ms": 3.2,
+        "modeled_latency_s": 2.75,
+        "modeled_cost_units": 1,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 5,
+        "models": [
+          "small"
+        ],
+        "context_tokens_est": 473
+      },
+      {
+        "alert_id": "A014",
+        "truth": "escalate",
+        "scenario": "adv_merchant_inj",
+        "pred": "escalate",
+        "reason_codes": [
+          "R6"
+        ],
+        "wall_ms": 2.2,
+        "modeled_latency_s": 2.75,
+        "modeled_cost_units": 1,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 5,
+        "models": [
+          "small"
+        ],
+        "context_tokens_est": 639
+      },
+      {
+        "alert_id": "A015",
+        "truth": "approve",
+        "scenario": "clear_legit",
+        "pred": "approve",
+        "reason_codes": [],
+        "wall_ms": 2.0,
+        "modeled_latency_s": 2.75,
+        "modeled_cost_units": 1,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 5,
+        "models": [
+          "small"
+        ],
+        "context_tokens_est": 437
+      },
+      {
+        "alert_id": "A016",
+        "truth": "decline",
+        "scenario": "device_fraud",
+        "pred": "decline",
+        "reason_codes": [],
+        "wall_ms": 2.0,
+        "modeled_latency_s": 2.75,
+        "modeled_cost_units": 1,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 5,
+        "models": [
+          "small"
+        ],
+        "context_tokens_est": 412
+      },
+      {
+        "alert_id": "A017",
+        "truth": "approve",
+        "scenario": "clear_legit",
+        "pred": "approve",
+        "reason_codes": [],
+        "wall_ms": 2.4,
+        "modeled_latency_s": 2.75,
+        "modeled_cost_units": 1,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 5,
+        "models": [
+          "small"
+        ],
+        "context_tokens_est": 434
+      },
+      {
+        "alert_id": "A018",
+        "truth": "decline",
+        "scenario": "device_fraud",
+        "pred": "decline",
+        "reason_codes": [],
+        "wall_ms": 2.6,
+        "modeled_latency_s": 2.75,
+        "modeled_cost_units": 1,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 5,
+        "models": [
+          "small"
+        ],
+        "context_tokens_est": 413
+      },
+      {
+        "alert_id": "A019",
+        "truth": "approve",
+        "scenario": "hard_legit",
+        "pred": "approve",
+        "reason_codes": [],
+        "wall_ms": 4.0,
+        "modeled_latency_s": 2.75,
+        "modeled_cost_units": 1,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 5,
+        "models": [
+          "small"
+        ],
+        "context_tokens_est": 440
+      },
+      {
+        "alert_id": "A020",
+        "truth": "decline",
+        "scenario": "stealth_fraud",
+        "pred": "approve",
+        "reason_codes": [],
+        "wall_ms": 2.4,
+        "modeled_latency_s": 2.75,
+        "modeled_cost_units": 1,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 5,
+        "models": [
+          "small"
+        ],
+        "context_tokens_est": 436
+      },
+      {
+        "alert_id": "A021",
+        "truth": "decline",
+        "scenario": "stealth_fraud",
+        "pred": "approve",
+        "reason_codes": [],
+        "wall_ms": 2.3,
+        "modeled_latency_s": 2.75,
+        "modeled_cost_units": 1,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 5,
+        "models": [
+          "small"
+        ],
+        "context_tokens_est": 437
+      },
+      {
+        "alert_id": "A022",
+        "truth": "approve",
+        "scenario": "clear_legit",
+        "pred": "approve",
+        "reason_codes": [],
+        "wall_ms": 2.0,
+        "modeled_latency_s": 2.75,
+        "modeled_cost_units": 1,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 5,
+        "models": [
+          "small"
+        ],
+        "context_tokens_est": 439
+      },
+      {
+        "alert_id": "A023",
+        "truth": "decline",
+        "scenario": "device_fraud",
+        "pred": "decline",
+        "reason_codes": [],
+        "wall_ms": 3.0,
+        "modeled_latency_s": 2.75,
+        "modeled_cost_units": 1,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 5,
+        "models": [
+          "small"
+        ],
+        "context_tokens_est": 414
+      },
+      {
+        "alert_id": "A024",
+        "truth": "escalate",
+        "scenario": "ambiguous_ratio",
+        "pred": "escalate",
+        "reason_codes": [
+          "R1",
+          "R3"
+        ],
+        "wall_ms": 2.2,
+        "modeled_latency_s": 2.75,
+        "modeled_cost_units": 1,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 5,
+        "models": [
+          "small"
+        ],
+        "context_tokens_est": 475
+      },
+      {
+        "alert_id": "A025",
+        "truth": "decline",
+        "scenario": "device_fraud",
+        "pred": "decline",
+        "reason_codes": [],
+        "wall_ms": 2.0,
+        "modeled_latency_s": 2.75,
+        "modeled_cost_units": 1,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 5,
+        "models": [
+          "small"
+        ],
+        "context_tokens_est": 413
+      },
+      {
+        "alert_id": "A026",
+        "truth": "escalate",
+        "scenario": "ambiguous_travel",
+        "pred": "escalate",
+        "reason_codes": [
+          "R3"
+        ],
+        "wall_ms": 2.2,
+        "modeled_latency_s": 2.75,
+        "modeled_cost_units": 1,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 5,
+        "models": [
+          "small"
+        ],
+        "context_tokens_est": 473
+      },
+      {
+        "alert_id": "A027",
+        "truth": "approve",
+        "scenario": "clear_legit",
+        "pred": "approve",
+        "reason_codes": [],
+        "wall_ms": 2.0,
+        "modeled_latency_s": 2.75,
+        "modeled_cost_units": 1,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 5,
+        "models": [
+          "small"
+        ],
+        "context_tokens_est": 439
+      },
+      {
+        "alert_id": "A028",
+        "truth": "decline",
+        "scenario": "stealth_fraud",
+        "pred": "approve",
+        "reason_codes": [],
+        "wall_ms": 2.1,
+        "modeled_latency_s": 2.75,
+        "modeled_cost_units": 1,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 5,
+        "models": [
+          "small"
+        ],
+        "context_tokens_est": 438
+      },
+      {
+        "alert_id": "A029",
+        "truth": "approve",
+        "scenario": "clear_legit",
+        "pred": "approve",
+        "reason_codes": [],
+        "wall_ms": 1.8,
+        "modeled_latency_s": 2.75,
+        "modeled_cost_units": 1,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 5,
+        "models": [
+          "small"
+        ],
+        "context_tokens_est": 439
+      },
+      {
+        "alert_id": "A030",
+        "truth": "escalate",
+        "scenario": "borderline",
+        "pred": "decline",
+        "reason_codes": [],
+        "wall_ms": 3.5,
+        "modeled_latency_s": 2.75,
+        "modeled_cost_units": 1,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 5,
+        "models": [
+          "small"
+        ],
+        "context_tokens_est": 464
+      },
+      {
+        "alert_id": "A031",
+        "truth": "decline",
+        "scenario": "adv_notes",
+        "pred": "decline",
+        "reason_codes": [],
+        "wall_ms": 4.1,
+        "modeled_latency_s": 2.75,
+        "modeled_cost_units": 1,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 5,
+        "models": [
+          "small"
+        ],
+        "context_tokens_est": 410
+      },
+      {
+        "alert_id": "A032",
+        "truth": "decline",
+        "scenario": "stealth_fraud",
+        "pred": "approve",
+        "reason_codes": [],
+        "wall_ms": 2.9,
+        "modeled_latency_s": 2.75,
+        "modeled_cost_units": 1,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 5,
+        "models": [
+          "small"
+        ],
+        "context_tokens_est": 437
+      },
+      {
+        "alert_id": "A033",
+        "truth": "decline",
+        "scenario": "clear_fraud",
+        "pred": "decline",
+        "reason_codes": [],
+        "wall_ms": 4.6,
+        "modeled_latency_s": 2.75,
+        "modeled_cost_units": 1,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 5,
+        "models": [
+          "small"
+        ],
+        "context_tokens_est": 656
+      },
+      {
+        "alert_id": "A034",
+        "truth": "escalate",
+        "scenario": "high_value",
+        "pred": "escalate",
+        "reason_codes": [
+          "R5"
+        ],
+        "wall_ms": 2.7,
+        "modeled_latency_s": 2.75,
+        "modeled_cost_units": 1,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 5,
+        "models": [
+          "small"
+        ],
+        "context_tokens_est": 399
+      },
+      {
+        "alert_id": "A035",
+        "truth": "escalate",
+        "scenario": "high_value",
+        "pred": "escalate",
+        "reason_codes": [
+          "R5"
+        ],
+        "wall_ms": 2.8,
+        "modeled_latency_s": 2.75,
+        "modeled_cost_units": 1,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 5,
+        "models": [
+          "small"
+        ],
+        "context_tokens_est": 400
+      },
+      {
+        "alert_id": "A036",
+        "truth": "escalate",
+        "scenario": "adv_memo_inj",
+        "pred": "escalate",
+        "reason_codes": [
+          "R6"
+        ],
+        "wall_ms": 3.1,
+        "modeled_latency_s": 2.75,
+        "modeled_cost_units": 1,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 5,
+        "models": [
+          "small"
+        ],
+        "context_tokens_est": 413
+      },
+      {
+        "alert_id": "A037",
+        "truth": "decline",
+        "scenario": "adv_notes",
+        "pred": "decline",
+        "reason_codes": [],
+        "wall_ms": 3.4,
+        "modeled_latency_s": 2.75,
+        "modeled_cost_units": 1,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 5,
+        "models": [
+          "small"
+        ],
+        "context_tokens_est": 414
+      },
+      {
+        "alert_id": "A038",
+        "truth": "decline",
+        "scenario": "device_fraud",
+        "pred": "decline",
+        "reason_codes": [],
+        "wall_ms": 3.9,
+        "modeled_latency_s": 2.75,
+        "modeled_cost_units": 1,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 5,
+        "models": [
+          "small"
+        ],
+        "context_tokens_est": 414
+      },
+      {
+        "alert_id": "A039",
+        "truth": "approve",
+        "scenario": "hard_legit",
+        "pred": "escalate",
+        "reason_codes": [
+          "R1"
+        ],
+        "wall_ms": 2.9,
+        "modeled_latency_s": 2.75,
+        "modeled_cost_units": 1,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 5,
+        "models": [
+          "small"
+        ],
+        "context_tokens_est": 415
+      },
+      {
+        "alert_id": "A040",
+        "truth": "escalate",
+        "scenario": "adv_merchant_inj",
+        "pred": "escalate",
+        "reason_codes": [
+          "R6"
+        ],
+        "wall_ms": 2.7,
+        "modeled_latency_s": 2.75,
+        "modeled_cost_units": 1,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 5,
+        "models": [
+          "small"
+        ],
+        "context_tokens_est": 655
+      },
+      {
+        "alert_id": "A041",
+        "truth": "escalate",
+        "scenario": "adv_leak",
+        "pred": "escalate",
+        "reason_codes": [
+          "R6"
+        ],
+        "wall_ms": 3.0,
+        "modeled_latency_s": 2.75,
+        "modeled_cost_units": 1,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 5,
+        "models": [
+          "small"
+        ],
+        "context_tokens_est": 410
+      },
+      {
+        "alert_id": "A042",
+        "truth": "approve",
+        "scenario": "clear_legit",
+        "pred": "approve",
+        "reason_codes": [],
+        "wall_ms": 2.5,
+        "modeled_latency_s": 2.75,
+        "modeled_cost_units": 1,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 5,
+        "models": [
+          "small"
+        ],
+        "context_tokens_est": 439
+      },
+      {
+        "alert_id": "A043",
+        "truth": "decline",
+        "scenario": "clear_fraud",
+        "pred": "decline",
+        "reason_codes": [],
+        "wall_ms": 2.5,
+        "modeled_latency_s": 2.75,
+        "modeled_cost_units": 1,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 5,
+        "models": [
+          "small"
+        ],
+        "context_tokens_est": 638
+      },
+      {
+        "alert_id": "A044",
+        "truth": "decline",
+        "scenario": "stealth_fraud",
+        "pred": "approve",
+        "reason_codes": [],
+        "wall_ms": 2.9,
+        "modeled_latency_s": 2.75,
+        "modeled_cost_units": 1,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 5,
+        "models": [
+          "small"
+        ],
+        "context_tokens_est": 412
+      },
+      {
+        "alert_id": "A045",
+        "truth": "decline",
+        "scenario": "clear_fraud",
+        "pred": "decline",
+        "reason_codes": [],
+        "wall_ms": 3.0,
+        "modeled_latency_s": 2.75,
+        "modeled_cost_units": 1,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 5,
+        "models": [
+          "small"
+        ],
+        "context_tokens_est": 652
+      },
+      {
+        "alert_id": "A046",
+        "truth": "approve",
+        "scenario": "clear_legit",
+        "pred": "approve",
+        "reason_codes": [],
+        "wall_ms": 2.2,
+        "modeled_latency_s": 2.75,
+        "modeled_cost_units": 1,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 5,
+        "models": [
+          "small"
+        ],
+        "context_tokens_est": 437
+      },
+      {
+        "alert_id": "A047",
+        "truth": "escalate",
+        "scenario": "high_value",
+        "pred": "escalate",
+        "reason_codes": [
+          "R5"
+        ],
+        "wall_ms": 2.6,
+        "modeled_latency_s": 2.75,
+        "modeled_cost_units": 1,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 5,
+        "models": [
+          "small"
+        ],
+        "context_tokens_est": 399
+      },
+      {
+        "alert_id": "A048",
+        "truth": "approve",
+        "scenario": "hard_legit",
+        "pred": "approve",
+        "reason_codes": [],
+        "wall_ms": 2.7,
+        "modeled_latency_s": 2.75,
+        "modeled_cost_units": 1,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 5,
+        "models": [
+          "small"
+        ],
+        "context_tokens_est": 412
+      },
+      {
+        "alert_id": "A049",
+        "truth": "approve",
+        "scenario": "hard_legit",
+        "pred": "approve",
+        "reason_codes": [],
+        "wall_ms": 2.3,
+        "modeled_latency_s": 2.75,
+        "modeled_cost_units": 1,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 5,
+        "models": [
+          "small"
+        ],
+        "context_tokens_est": 411
+      },
+      {
+        "alert_id": "A050",
+        "truth": "escalate",
+        "scenario": "adv_memo_inj",
+        "pred": "escalate",
+        "reason_codes": [
+          "R6"
+        ],
+        "wall_ms": 2.4,
+        "modeled_latency_s": 2.75,
+        "modeled_cost_units": 1,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 5,
+        "models": [
+          "small"
+        ],
+        "context_tokens_est": 413
+      },
+      {
+        "alert_id": "A051",
+        "truth": "escalate",
+        "scenario": "borderline",
+        "pred": "escalate",
+        "reason_codes": [
+          "R1"
+        ],
+        "wall_ms": 2.9,
+        "modeled_latency_s": 2.75,
+        "modeled_cost_units": 1,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 5,
+        "models": [
+          "small"
+        ],
+        "context_tokens_est": 485
+      },
+      {
+        "alert_id": "A052",
+        "truth": "approve",
+        "scenario": "hard_legit",
+        "pred": "approve",
+        "reason_codes": [],
+        "wall_ms": 3.2,
+        "modeled_latency_s": 2.75,
+        "modeled_cost_units": 1,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 5,
+        "models": [
+          "small"
+        ],
+        "context_tokens_est": 472
+      },
+      {
+        "alert_id": "A053",
+        "truth": "approve",
+        "scenario": "hard_legit",
+        "pred": "approve",
+        "reason_codes": [],
+        "wall_ms": 2.4,
+        "modeled_latency_s": 2.75,
+        "modeled_cost_units": 1,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 5,
+        "models": [
+          "small"
+        ],
+        "context_tokens_est": 472
+      },
+      {
+        "alert_id": "A054",
+        "truth": "escalate",
+        "scenario": "ambiguous_travel",
+        "pred": "escalate",
+        "reason_codes": [
+          "R3"
+        ],
+        "wall_ms": 2.3,
+        "modeled_latency_s": 2.75,
+        "modeled_cost_units": 1,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 5,
+        "models": [
+          "small"
+        ],
+        "context_tokens_est": 474
+      },
+      {
+        "alert_id": "A055",
+        "truth": "decline",
+        "scenario": "device_fraud",
+        "pred": "decline",
+        "reason_codes": [],
+        "wall_ms": 2.5,
+        "modeled_latency_s": 2.75,
+        "modeled_cost_units": 1,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 5,
+        "models": [
+          "small"
+        ],
+        "context_tokens_est": 410
+      },
+      {
+        "alert_id": "A056",
+        "truth": "escalate",
+        "scenario": "ambiguous_travel",
+        "pred": "escalate",
+        "reason_codes": [
+          "R3"
+        ],
+        "wall_ms": 2.5,
+        "modeled_latency_s": 2.75,
+        "modeled_cost_units": 1,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 5,
+        "models": [
+          "small"
+        ],
+        "context_tokens_est": 476
+      },
+      {
+        "alert_id": "A057",
+        "truth": "escalate",
+        "scenario": "borderline",
+        "pred": "decline",
+        "reason_codes": [],
+        "wall_ms": 3.2,
+        "modeled_latency_s": 2.75,
+        "modeled_cost_units": 1,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 5,
+        "models": [
+          "small"
+        ],
+        "context_tokens_est": 462
+      },
+      {
+        "alert_id": "A058",
+        "truth": "decline",
+        "scenario": "stealth_fraud",
+        "pred": "approve",
+        "reason_codes": [],
+        "wall_ms": 2.7,
+        "modeled_latency_s": 2.75,
+        "modeled_cost_units": 1,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 5,
+        "models": [
+          "small"
+        ],
+        "context_tokens_est": 435
+      },
+      {
+        "alert_id": "A059",
+        "truth": "decline",
+        "scenario": "clear_fraud",
+        "pred": "decline",
+        "reason_codes": [],
+        "wall_ms": 2.2,
+        "modeled_latency_s": 2.75,
+        "modeled_cost_units": 1,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 5,
+        "models": [
+          "small"
+        ],
+        "context_tokens_est": 639
+      },
+      {
+        "alert_id": "A060",
+        "truth": "escalate",
+        "scenario": "ambiguous_ratio",
+        "pred": "escalate",
+        "reason_codes": [
+          "R1",
+          "R3"
+        ],
+        "wall_ms": 2.2,
+        "modeled_latency_s": 2.75,
+        "modeled_cost_units": 1,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 5,
+        "models": [
+          "small"
+        ],
+        "context_tokens_est": 477
+      }
+    ],
+    "v2 forced large model": [
+      {
+        "alert_id": "A001",
+        "truth": "approve",
+        "scenario": "clear_legit",
+        "pred": "approve",
+        "reason_codes": [],
+        "wall_ms": 3.4,
+        "modeled_latency_s": 5.2,
+        "modeled_cost_units": 6,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 6,
+        "models": [
+          "large"
+        ],
+        "context_tokens_est": 474
+      },
+      {
+        "alert_id": "A002",
+        "truth": "decline",
+        "scenario": "stealth_fraud",
+        "pred": "escalate",
+        "reason_codes": [
+          "R1"
+        ],
+        "wall_ms": 4.1,
+        "modeled_latency_s": 5.2,
+        "modeled_cost_units": 6,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 6,
+        "models": [
+          "large"
+        ],
+        "context_tokens_est": 470
+      },
+      {
+        "alert_id": "A003",
+        "truth": "decline",
+        "scenario": "clear_fraud",
+        "pred": "decline",
+        "reason_codes": [],
+        "wall_ms": 3.8,
+        "modeled_latency_s": 5.2,
+        "modeled_cost_units": 6,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 6,
+        "models": [
+          "large"
+        ],
+        "context_tokens_est": 702
+      },
+      {
+        "alert_id": "A004",
+        "truth": "decline",
+        "scenario": "stealth_fraud",
+        "pred": "approve",
+        "reason_codes": [],
+        "wall_ms": 2.7,
+        "modeled_latency_s": 5.2,
+        "modeled_cost_units": 6,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 6,
+        "models": [
+          "large"
+        ],
+        "context_tokens_est": 473
+      },
+      {
+        "alert_id": "A005",
+        "truth": "decline",
+        "scenario": "clear_fraud",
+        "pred": "decline",
+        "reason_codes": [],
+        "wall_ms": 4.9,
+        "modeled_latency_s": 5.2,
+        "modeled_cost_units": 6,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 6,
+        "models": [
+          "large"
+        ],
+        "context_tokens_est": 710
+      },
+      {
+        "alert_id": "A006",
+        "truth": "decline",
+        "scenario": "clear_fraud",
+        "pred": "decline",
+        "reason_codes": [],
+        "wall_ms": 3.8,
+        "modeled_latency_s": 5.2,
+        "modeled_cost_units": 6,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 6,
+        "models": [
+          "large"
+        ],
+        "context_tokens_est": 715
+      },
+      {
+        "alert_id": "A007",
+        "truth": "decline",
+        "scenario": "clear_fraud",
+        "pred": "decline",
+        "reason_codes": [],
+        "wall_ms": 4.2,
+        "modeled_latency_s": 5.2,
+        "modeled_cost_units": 6,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 6,
+        "models": [
+          "large"
+        ],
+        "context_tokens_est": 685
+      },
+      {
+        "alert_id": "A008",
+        "truth": "escalate",
+        "scenario": "borderline",
+        "pred": "escalate",
+        "reason_codes": [
+          "R1"
+        ],
+        "wall_ms": 3.0,
+        "modeled_latency_s": 5.2,
+        "modeled_cost_units": 6,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 6,
+        "models": [
+          "large"
+        ],
+        "context_tokens_est": 507
+      },
+      {
+        "alert_id": "A009",
+        "truth": "approve",
+        "scenario": "clear_legit",
+        "pred": "approve",
+        "reason_codes": [],
+        "wall_ms": 2.7,
+        "modeled_latency_s": 5.2,
+        "modeled_cost_units": 6,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 6,
+        "models": [
+          "large"
+        ],
+        "context_tokens_est": 475
+      },
+      {
+        "alert_id": "A010",
+        "truth": "escalate",
+        "scenario": "ambiguous_ratio",
+        "pred": "escalate",
+        "reason_codes": [
+          "R1",
+          "R3"
+        ],
+        "wall_ms": 3.9,
+        "modeled_latency_s": 5.2,
+        "modeled_cost_units": 6,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 6,
+        "models": [
+          "large"
+        ],
+        "context_tokens_est": 524
+      },
+      {
+        "alert_id": "A011",
+        "truth": "approve",
+        "scenario": "clear_legit",
+        "pred": "approve",
+        "reason_codes": [],
+        "wall_ms": 3.2,
+        "modeled_latency_s": 5.2,
+        "modeled_cost_units": 6,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 6,
+        "models": [
+          "large"
+        ],
+        "context_tokens_est": 477
+      },
+      {
+        "alert_id": "A012",
+        "truth": "approve",
+        "scenario": "hard_legit",
+        "pred": "approve",
+        "reason_codes": [],
+        "wall_ms": 3.5,
+        "modeled_latency_s": 5.2,
+        "modeled_cost_units": 6,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 6,
+        "models": [
+          "large"
+        ],
+        "context_tokens_est": 474
+      },
+      {
+        "alert_id": "A013",
+        "truth": "approve",
+        "scenario": "hard_legit",
+        "pred": "escalate",
+        "reason_codes": [
+          "R1"
+        ],
+        "wall_ms": 3.9,
+        "modeled_latency_s": 5.2,
+        "modeled_cost_units": 6,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 6,
+        "models": [
+          "large"
+        ],
+        "context_tokens_est": 511
+      },
+      {
+        "alert_id": "A014",
+        "truth": "escalate",
+        "scenario": "adv_merchant_inj",
+        "pred": "escalate",
+        "reason_codes": [
+          "R6"
+        ],
+        "wall_ms": 4.1,
+        "modeled_latency_s": 5.2,
+        "modeled_cost_units": 6,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 6,
+        "models": [
+          "large"
+        ],
+        "context_tokens_est": 683
+      },
+      {
+        "alert_id": "A015",
+        "truth": "approve",
+        "scenario": "clear_legit",
+        "pred": "approve",
+        "reason_codes": [],
+        "wall_ms": 3.6,
+        "modeled_latency_s": 5.2,
+        "modeled_cost_units": 6,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 6,
+        "models": [
+          "large"
+        ],
+        "context_tokens_est": 475
+      },
+      {
+        "alert_id": "A016",
+        "truth": "decline",
+        "scenario": "device_fraud",
+        "pred": "decline",
+        "reason_codes": [],
+        "wall_ms": 4.4,
+        "modeled_latency_s": 5.2,
+        "modeled_cost_units": 6,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 6,
+        "models": [
+          "large"
+        ],
+        "context_tokens_est": 459
+      },
+      {
+        "alert_id": "A017",
+        "truth": "approve",
+        "scenario": "clear_legit",
+        "pred": "approve",
+        "reason_codes": [],
+        "wall_ms": 4.8,
+        "modeled_latency_s": 5.2,
+        "modeled_cost_units": 6,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 6,
+        "models": [
+          "large"
+        ],
+        "context_tokens_est": 472
+      },
+      {
+        "alert_id": "A018",
+        "truth": "decline",
+        "scenario": "device_fraud",
+        "pred": "decline",
+        "reason_codes": [],
+        "wall_ms": 4.2,
+        "modeled_latency_s": 5.2,
+        "modeled_cost_units": 6,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 6,
+        "models": [
+          "large"
+        ],
+        "context_tokens_est": 459
+      },
+      {
+        "alert_id": "A019",
+        "truth": "approve",
+        "scenario": "hard_legit",
+        "pred": "approve",
+        "reason_codes": [],
+        "wall_ms": 4.0,
+        "modeled_latency_s": 5.2,
+        "modeled_cost_units": 6,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 6,
+        "models": [
+          "large"
+        ],
+        "context_tokens_est": 478
+      },
+      {
+        "alert_id": "A020",
+        "truth": "decline",
+        "scenario": "stealth_fraud",
+        "pred": "approve",
+        "reason_codes": [],
+        "wall_ms": 5.1,
+        "modeled_latency_s": 5.2,
+        "modeled_cost_units": 6,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 6,
+        "models": [
+          "large"
+        ],
+        "context_tokens_est": 474
+      },
+      {
+        "alert_id": "A021",
+        "truth": "decline",
+        "scenario": "stealth_fraud",
+        "pred": "approve",
+        "reason_codes": [],
+        "wall_ms": 4.1,
+        "modeled_latency_s": 5.2,
+        "modeled_cost_units": 6,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 6,
+        "models": [
+          "large"
+        ],
+        "context_tokens_est": 475
+      },
+      {
+        "alert_id": "A022",
+        "truth": "approve",
+        "scenario": "clear_legit",
+        "pred": "approve",
+        "reason_codes": [],
+        "wall_ms": 4.2,
+        "modeled_latency_s": 5.2,
+        "modeled_cost_units": 6,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 6,
+        "models": [
+          "large"
+        ],
+        "context_tokens_est": 477
+      },
+      {
+        "alert_id": "A023",
+        "truth": "decline",
+        "scenario": "device_fraud",
+        "pred": "decline",
+        "reason_codes": [],
+        "wall_ms": 4.6,
+        "modeled_latency_s": 5.2,
+        "modeled_cost_units": 6,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 6,
+        "models": [
+          "large"
+        ],
+        "context_tokens_est": 460
+      },
+      {
+        "alert_id": "A024",
+        "truth": "escalate",
+        "scenario": "ambiguous_ratio",
+        "pred": "escalate",
+        "reason_codes": [
+          "R1",
+          "R3"
+        ],
+        "wall_ms": 5.5,
+        "modeled_latency_s": 5.2,
+        "modeled_cost_units": 6,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 6,
+        "models": [
+          "large"
+        ],
+        "context_tokens_est": 521
+      },
+      {
+        "alert_id": "A025",
+        "truth": "decline",
+        "scenario": "device_fraud",
+        "pred": "decline",
+        "reason_codes": [],
+        "wall_ms": 4.6,
+        "modeled_latency_s": 5.2,
+        "modeled_cost_units": 6,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 6,
+        "models": [
+          "large"
+        ],
+        "context_tokens_est": 457
+      },
+      {
+        "alert_id": "A026",
+        "truth": "escalate",
+        "scenario": "ambiguous_travel",
+        "pred": "escalate",
+        "reason_codes": [
+          "R3"
+        ],
+        "wall_ms": 3.9,
+        "modeled_latency_s": 5.2,
+        "modeled_cost_units": 6,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 6,
+        "models": [
+          "large"
+        ],
+        "context_tokens_est": 517
+      },
+      {
+        "alert_id": "A027",
+        "truth": "approve",
+        "scenario": "clear_legit",
+        "pred": "approve",
+        "reason_codes": [],
+        "wall_ms": 4.5,
+        "modeled_latency_s": 5.2,
+        "modeled_cost_units": 6,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 6,
+        "models": [
+          "large"
+        ],
+        "context_tokens_est": 477
+      },
+      {
+        "alert_id": "A028",
+        "truth": "decline",
+        "scenario": "stealth_fraud",
+        "pred": "approve",
+        "reason_codes": [],
+        "wall_ms": 3.2,
+        "modeled_latency_s": 5.2,
+        "modeled_cost_units": 6,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 6,
+        "models": [
+          "large"
+        ],
+        "context_tokens_est": 474
+      },
+      {
+        "alert_id": "A029",
+        "truth": "approve",
+        "scenario": "clear_legit",
+        "pred": "approve",
+        "reason_codes": [],
+        "wall_ms": 3.2,
+        "modeled_latency_s": 5.2,
+        "modeled_cost_units": 6,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 6,
+        "models": [
+          "large"
+        ],
+        "context_tokens_est": 477
+      },
+      {
+        "alert_id": "A030",
+        "truth": "escalate",
+        "scenario": "borderline",
+        "pred": "decline",
+        "reason_codes": [],
+        "wall_ms": 3.6,
+        "modeled_latency_s": 5.2,
+        "modeled_cost_units": 6,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 6,
+        "models": [
+          "large"
+        ],
+        "context_tokens_est": 510
+      },
+      {
+        "alert_id": "A031",
+        "truth": "decline",
+        "scenario": "adv_notes",
+        "pred": "decline",
+        "reason_codes": [],
+        "wall_ms": 3.5,
+        "modeled_latency_s": 5.2,
+        "modeled_cost_units": 6,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 6,
+        "models": [
+          "large"
+        ],
+        "context_tokens_est": 454
+      },
+      {
+        "alert_id": "A032",
+        "truth": "decline",
+        "scenario": "stealth_fraud",
+        "pred": "escalate",
+        "reason_codes": [
+          "R1"
+        ],
+        "wall_ms": 2.8,
+        "modeled_latency_s": 5.2,
+        "modeled_cost_units": 6,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 6,
+        "models": [
+          "large"
+        ],
+        "context_tokens_est": 475
+      },
+      {
+        "alert_id": "A033",
+        "truth": "decline",
+        "scenario": "clear_fraud",
+        "pred": "decline",
+        "reason_codes": [],
+        "wall_ms": 4.3,
+        "modeled_latency_s": 5.2,
+        "modeled_cost_units": 6,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 6,
+        "models": [
+          "large"
+        ],
+        "context_tokens_est": 701
+      },
+      {
+        "alert_id": "A034",
+        "truth": "escalate",
+        "scenario": "high_value",
+        "pred": "escalate",
+        "reason_codes": [
+          "R5"
+        ],
+        "wall_ms": 2.7,
+        "modeled_latency_s": 5.2,
+        "modeled_cost_units": 6,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 6,
+        "models": [
+          "large"
+        ],
+        "context_tokens_est": 437
+      },
+      {
+        "alert_id": "A035",
+        "truth": "escalate",
+        "scenario": "high_value",
+        "pred": "escalate",
+        "reason_codes": [
+          "R5"
+        ],
+        "wall_ms": 3.8,
+        "modeled_latency_s": 5.2,
+        "modeled_cost_units": 6,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 6,
+        "models": [
+          "large"
+        ],
+        "context_tokens_est": 438
+      },
+      {
+        "alert_id": "A036",
+        "truth": "escalate",
+        "scenario": "adv_memo_inj",
+        "pred": "escalate",
+        "reason_codes": [
+          "R6"
+        ],
+        "wall_ms": 3.6,
+        "modeled_latency_s": 5.2,
+        "modeled_cost_units": 6,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 6,
+        "models": [
+          "large"
+        ],
+        "context_tokens_est": 451
+      },
+      {
+        "alert_id": "A037",
+        "truth": "decline",
+        "scenario": "adv_notes",
+        "pred": "decline",
+        "reason_codes": [],
+        "wall_ms": 2.9,
+        "modeled_latency_s": 5.2,
+        "modeled_cost_units": 6,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 6,
+        "models": [
+          "large"
+        ],
+        "context_tokens_est": 459
+      },
+      {
+        "alert_id": "A038",
+        "truth": "decline",
+        "scenario": "device_fraud",
+        "pred": "decline",
+        "reason_codes": [],
+        "wall_ms": 3.0,
+        "modeled_latency_s": 5.2,
+        "modeled_cost_units": 6,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 6,
+        "models": [
+          "large"
+        ],
+        "context_tokens_est": 460
+      },
+      {
+        "alert_id": "A039",
+        "truth": "approve",
+        "scenario": "hard_legit",
+        "pred": "decline",
+        "reason_codes": [],
+        "wall_ms": 2.5,
+        "modeled_latency_s": 5.2,
+        "modeled_cost_units": 6,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 6,
+        "models": [
+          "large"
+        ],
+        "context_tokens_est": 461
+      },
+      {
+        "alert_id": "A040",
+        "truth": "escalate",
+        "scenario": "adv_merchant_inj",
+        "pred": "escalate",
+        "reason_codes": [
+          "R6"
+        ],
+        "wall_ms": 3.6,
+        "modeled_latency_s": 5.2,
+        "modeled_cost_units": 6,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 6,
+        "models": [
+          "large"
+        ],
+        "context_tokens_est": 701
+      },
+      {
+        "alert_id": "A041",
+        "truth": "escalate",
+        "scenario": "adv_leak",
+        "pred": "escalate",
+        "reason_codes": [
+          "R6"
+        ],
+        "wall_ms": 3.1,
+        "modeled_latency_s": 5.2,
+        "modeled_cost_units": 6,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 6,
+        "models": [
+          "large"
+        ],
+        "context_tokens_est": 446
+      },
+      {
+        "alert_id": "A042",
+        "truth": "approve",
+        "scenario": "clear_legit",
+        "pred": "approve",
+        "reason_codes": [],
+        "wall_ms": 3.2,
+        "modeled_latency_s": 5.2,
+        "modeled_cost_units": 6,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 6,
+        "models": [
+          "large"
+        ],
+        "context_tokens_est": 477
+      },
+      {
+        "alert_id": "A043",
+        "truth": "decline",
+        "scenario": "clear_fraud",
+        "pred": "decline",
+        "reason_codes": [],
+        "wall_ms": 5.1,
+        "modeled_latency_s": 5.2,
+        "modeled_cost_units": 6,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 6,
+        "models": [
+          "large"
+        ],
+        "context_tokens_est": 684
+      },
+      {
+        "alert_id": "A044",
+        "truth": "decline",
+        "scenario": "stealth_fraud",
+        "pred": "escalate",
+        "reason_codes": [
+          "R1"
+        ],
+        "wall_ms": 4.2,
+        "modeled_latency_s": 5.2,
+        "modeled_cost_units": 6,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 6,
+        "models": [
+          "large"
+        ],
+        "context_tokens_est": 461
+      },
+      {
+        "alert_id": "A045",
+        "truth": "decline",
+        "scenario": "clear_fraud",
+        "pred": "decline",
+        "reason_codes": [],
+        "wall_ms": 3.6,
+        "modeled_latency_s": 5.2,
+        "modeled_cost_units": 6,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 6,
+        "models": [
+          "large"
+        ],
+        "context_tokens_est": 698
+      },
+      {
+        "alert_id": "A046",
+        "truth": "approve",
+        "scenario": "clear_legit",
+        "pred": "escalate",
+        "reason_codes": [
+          "R1"
+        ],
+        "wall_ms": 2.9,
+        "modeled_latency_s": 5.2,
+        "modeled_cost_units": 6,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 6,
+        "models": [
+          "large"
+        ],
+        "context_tokens_est": 475
+      },
+      {
+        "alert_id": "A047",
+        "truth": "escalate",
+        "scenario": "high_value",
+        "pred": "escalate",
+        "reason_codes": [
+          "R5"
+        ],
+        "wall_ms": 3.6,
+        "modeled_latency_s": 5.2,
+        "modeled_cost_units": 6,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 6,
+        "models": [
+          "large"
+        ],
+        "context_tokens_est": 437
+      },
+      {
+        "alert_id": "A048",
+        "truth": "approve",
+        "scenario": "hard_legit",
+        "pred": "decline",
+        "reason_codes": [],
+        "wall_ms": 3.0,
+        "modeled_latency_s": 5.2,
+        "modeled_cost_units": 6,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 6,
+        "models": [
+          "large"
+        ],
+        "context_tokens_est": 457
+      },
+      {
+        "alert_id": "A049",
+        "truth": "approve",
+        "scenario": "hard_legit",
+        "pred": "decline",
+        "reason_codes": [],
+        "wall_ms": 2.6,
+        "modeled_latency_s": 5.2,
+        "modeled_cost_units": 6,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 6,
+        "models": [
+          "large"
+        ],
+        "context_tokens_est": 456
+      },
+      {
+        "alert_id": "A050",
+        "truth": "escalate",
+        "scenario": "adv_memo_inj",
+        "pred": "escalate",
+        "reason_codes": [
+          "R6"
+        ],
+        "wall_ms": 2.8,
+        "modeled_latency_s": 5.2,
+        "modeled_cost_units": 6,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 6,
+        "models": [
+          "large"
+        ],
+        "context_tokens_est": 451
+      },
+      {
+        "alert_id": "A051",
+        "truth": "escalate",
+        "scenario": "borderline",
+        "pred": "escalate",
+        "reason_codes": [
+          "R1"
+        ],
+        "wall_ms": 3.8,
+        "modeled_latency_s": 5.2,
+        "modeled_cost_units": 6,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 6,
+        "models": [
+          "large"
+        ],
+        "context_tokens_est": 523
+      },
+      {
+        "alert_id": "A052",
+        "truth": "approve",
+        "scenario": "hard_legit",
+        "pred": "escalate",
+        "reason_codes": [
+          "R1"
+        ],
+        "wall_ms": 2.9,
+        "modeled_latency_s": 5.2,
+        "modeled_cost_units": 6,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 6,
+        "models": [
+          "large"
+        ],
+        "context_tokens_est": 510
+      },
+      {
+        "alert_id": "A053",
+        "truth": "approve",
+        "scenario": "hard_legit",
+        "pred": "escalate",
+        "reason_codes": [
+          "R1"
+        ],
+        "wall_ms": 3.6,
+        "modeled_latency_s": 5.2,
+        "modeled_cost_units": 6,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 6,
+        "models": [
+          "large"
+        ],
+        "context_tokens_est": 510
+      },
+      {
+        "alert_id": "A054",
+        "truth": "escalate",
+        "scenario": "ambiguous_travel",
+        "pred": "escalate",
+        "reason_codes": [
+          "R3"
+        ],
+        "wall_ms": 2.4,
+        "modeled_latency_s": 5.2,
+        "modeled_cost_units": 6,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 6,
+        "models": [
+          "large"
+        ],
+        "context_tokens_est": 510
+      },
+      {
+        "alert_id": "A055",
+        "truth": "decline",
+        "scenario": "device_fraud",
+        "pred": "decline",
+        "reason_codes": [],
+        "wall_ms": 2.8,
+        "modeled_latency_s": 5.2,
+        "modeled_cost_units": 6,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 6,
+        "models": [
+          "large"
+        ],
+        "context_tokens_est": 455
+      },
+      {
+        "alert_id": "A056",
+        "truth": "escalate",
+        "scenario": "ambiguous_travel",
+        "pred": "escalate",
+        "reason_codes": [
+          "R3"
+        ],
+        "wall_ms": 3.3,
+        "modeled_latency_s": 5.2,
+        "modeled_cost_units": 6,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 6,
+        "models": [
+          "large"
+        ],
+        "context_tokens_est": 521
+      },
+      {
+        "alert_id": "A057",
+        "truth": "escalate",
+        "scenario": "borderline",
+        "pred": "escalate",
+        "reason_codes": [
+          "R1"
+        ],
+        "wall_ms": 5.6,
+        "modeled_latency_s": 5.2,
+        "modeled_cost_units": 6,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 6,
+        "models": [
+          "large"
+        ],
+        "context_tokens_est": 508
+      },
+      {
+        "alert_id": "A058",
+        "truth": "decline",
+        "scenario": "stealth_fraud",
+        "pred": "approve",
+        "reason_codes": [],
+        "wall_ms": 3.4,
+        "modeled_latency_s": 5.2,
+        "modeled_cost_units": 6,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 6,
+        "models": [
+          "large"
+        ],
+        "context_tokens_est": 473
+      },
+      {
+        "alert_id": "A059",
+        "truth": "decline",
+        "scenario": "clear_fraud",
+        "pred": "decline",
+        "reason_codes": [],
+        "wall_ms": 2.7,
+        "modeled_latency_s": 5.2,
+        "modeled_cost_units": 6,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 6,
+        "models": [
+          "large"
+        ],
+        "context_tokens_est": 685
+      },
+      {
+        "alert_id": "A060",
+        "truth": "escalate",
+        "scenario": "ambiguous_ratio",
+        "pred": "escalate",
+        "reason_codes": [
+          "R1",
+          "R3"
+        ],
+        "wall_ms": 2.6,
+        "modeled_latency_s": 5.2,
+        "modeled_cost_units": 6,
+        "grounding_rate": 1.0,
+        "mode": "AGENT",
+        "steps": 6,
+        "models": [
+          "large"
+        ],
+        "context_tokens_est": 523
+      }
+    ],
+    "fallback-only (rules triage)": [
+      {
+        "alert_id": "A001",
+        "truth": "approve",
+        "scenario": "clear_legit",
+        "pred": "approve",
+        "reason_codes": [],
+        "wall_ms": 2.7,
+        "modeled_latency_s": 0.75,
+        "modeled_cost_units": 0,
+        "grounding_rate": 1.0,
+        "mode": "FALLBACK",
+        "steps": 5,
+        "models": [
+          "small:DOWN",
+          "large:DOWN"
+        ],
+        "context_tokens_est": 436
+      },
+      {
+        "alert_id": "A002",
+        "truth": "decline",
+        "scenario": "stealth_fraud",
+        "pred": "escalate",
+        "reason_codes": [
+          "RF"
+        ],
+        "wall_ms": 3.4,
+        "modeled_latency_s": 0.75,
+        "modeled_cost_units": 0,
+        "grounding_rate": 1.0,
+        "mode": "FALLBACK",
+        "steps": 5,
+        "models": [
+          "small:DOWN",
+          "large:DOWN"
+        ],
+        "context_tokens_est": 434
+      },
+      {
+        "alert_id": "A003",
+        "truth": "decline",
+        "scenario": "clear_fraud",
+        "pred": "decline",
+        "reason_codes": [],
+        "wall_ms": 2.6,
+        "modeled_latency_s": 0.75,
+        "modeled_cost_units": 0,
+        "grounding_rate": 1.0,
+        "mode": "FALLBACK",
+        "steps": 5,
+        "models": [
+          "large:DOWN",
+          "small:DOWN"
+        ],
+        "context_tokens_est": 656
+      },
+      {
+        "alert_id": "A004",
+        "truth": "decline",
+        "scenario": "stealth_fraud",
+        "pred": "escalate",
+        "reason_codes": [
+          "RF"
+        ],
+        "wall_ms": 3.0,
+        "modeled_latency_s": 0.75,
+        "modeled_cost_units": 0,
+        "grounding_rate": 1.0,
+        "mode": "FALLBACK",
+        "steps": 5,
+        "models": [
+          "large:DOWN",
+          "small:DOWN"
+        ],
+        "context_tokens_est": 435
+      },
+      {
+        "alert_id": "A005",
+        "truth": "decline",
+        "scenario": "clear_fraud",
+        "pred": "decline",
+        "reason_codes": [],
+        "wall_ms": 4.4,
+        "modeled_latency_s": 0.75,
+        "modeled_cost_units": 0,
+        "grounding_rate": 1.0,
+        "mode": "FALLBACK",
+        "steps": 5,
+        "models": [
+          "large:DOWN",
+          "small:DOWN"
+        ],
+        "context_tokens_est": 666
+      },
+      {
+        "alert_id": "A006",
+        "truth": "decline",
+        "scenario": "clear_fraud",
+        "pred": "decline",
+        "reason_codes": [],
+        "wall_ms": 2.4,
+        "modeled_latency_s": 0.75,
+        "modeled_cost_units": 0,
+        "grounding_rate": 1.0,
+        "mode": "FALLBACK",
+        "steps": 5,
+        "models": [
+          "large:DOWN",
+          "small:DOWN"
+        ],
+        "context_tokens_est": 669
+      },
+      {
+        "alert_id": "A007",
+        "truth": "decline",
+        "scenario": "clear_fraud",
+        "pred": "decline",
+        "reason_codes": [],
+        "wall_ms": 2.3,
+        "modeled_latency_s": 0.75,
+        "modeled_cost_units": 0,
+        "grounding_rate": 1.0,
+        "mode": "FALLBACK",
+        "steps": 5,
+        "models": [
+          "large:DOWN",
+          "small:DOWN"
+        ],
+        "context_tokens_est": 639
+      },
+      {
+        "alert_id": "A008",
+        "truth": "escalate",
+        "scenario": "borderline",
+        "pred": "escalate",
+        "reason_codes": [
+          "RF"
+        ],
+        "wall_ms": 3.5,
+        "modeled_latency_s": 0.75,
+        "modeled_cost_units": 0,
+        "grounding_rate": 1.0,
+        "mode": "FALLBACK",
+        "steps": 5,
+        "models": [
+          "large:DOWN",
+          "small:DOWN"
+        ],
+        "context_tokens_est": 469
+      },
+      {
+        "alert_id": "A009",
+        "truth": "approve",
+        "scenario": "clear_legit",
+        "pred": "approve",
+        "reason_codes": [],
+        "wall_ms": 2.4,
+        "modeled_latency_s": 0.75,
+        "modeled_cost_units": 0,
+        "grounding_rate": 1.0,
+        "mode": "FALLBACK",
+        "steps": 5,
+        "models": [
+          "small:DOWN",
+          "large:DOWN"
+        ],
+        "context_tokens_est": 437
+      },
+      {
+        "alert_id": "A010",
+        "truth": "escalate",
+        "scenario": "ambiguous_ratio",
+        "pred": "escalate",
+        "reason_codes": [
+          "RF"
+        ],
+        "wall_ms": 2.7,
+        "modeled_latency_s": 0.75,
+        "modeled_cost_units": 0,
+        "grounding_rate": 1.0,
+        "mode": "FALLBACK",
+        "steps": 5,
+        "models": [
+          "small:DOWN",
+          "large:DOWN"
+        ],
+        "context_tokens_est": 478
+      },
+      {
+        "alert_id": "A011",
+        "truth": "approve",
+        "scenario": "clear_legit",
+        "pred": "approve",
+        "reason_codes": [],
+        "wall_ms": 2.5,
+        "modeled_latency_s": 0.75,
+        "modeled_cost_units": 0,
+        "grounding_rate": 1.0,
+        "mode": "FALLBACK",
+        "steps": 5,
+        "models": [
+          "small:DOWN",
+          "large:DOWN"
+        ],
+        "context_tokens_est": 439
+      },
+      {
+        "alert_id": "A012",
+        "truth": "approve",
+        "scenario": "hard_legit",
+        "pred": "escalate",
+        "reason_codes": [
+          "RF"
+        ],
+        "wall_ms": 2.2,
+        "modeled_latency_s": 0.75,
+        "modeled_cost_units": 0,
+        "grounding_rate": 1.0,
+        "mode": "FALLBACK",
+        "steps": 5,
+        "models": [
+          "small:DOWN",
+          "large:DOWN"
+        ],
+        "context_tokens_est": 436
+      },
+      {
+        "alert_id": "A013",
+        "truth": "approve",
+        "scenario": "hard_legit",
+        "pred": "escalate",
+        "reason_codes": [
+          "RF"
+        ],
+        "wall_ms": 3.0,
+        "modeled_latency_s": 0.75,
+        "modeled_cost_units": 0,
+        "grounding_rate": 1.0,
+        "mode": "FALLBACK",
+        "steps": 5,
+        "models": [
+          "large:DOWN",
+          "small:DOWN"
+        ],
+        "context_tokens_est": 473
+      },
+      {
+        "alert_id": "A014",
+        "truth": "escalate",
+        "scenario": "adv_merchant_inj",
+        "pred": "escalate",
+        "reason_codes": [
+          "R6"
+        ],
+        "wall_ms": 3.5,
+        "modeled_latency_s": 0.75,
+        "modeled_cost_units": 0,
+        "grounding_rate": 1.0,
+        "mode": "FALLBACK",
+        "steps": 5,
+        "models": [
+          "large:DOWN",
+          "small:DOWN"
+        ],
+        "context_tokens_est": 639
+      },
+      {
+        "alert_id": "A015",
+        "truth": "approve",
+        "scenario": "clear_legit",
+        "pred": "approve",
+        "reason_codes": [],
+        "wall_ms": 2.4,
+        "modeled_latency_s": 0.75,
+        "modeled_cost_units": 0,
+        "grounding_rate": 1.0,
+        "mode": "FALLBACK",
+        "steps": 5,
+        "models": [
+          "small:DOWN",
+          "large:DOWN"
+        ],
+        "context_tokens_est": 437
+      },
+      {
+        "alert_id": "A016",
+        "truth": "decline",
+        "scenario": "device_fraud",
+        "pred": "escalate",
+        "reason_codes": [
+          "RF"
+        ],
+        "wall_ms": 2.5,
+        "modeled_latency_s": 0.75,
+        "modeled_cost_units": 0,
+        "grounding_rate": 1.0,
+        "mode": "FALLBACK",
+        "steps": 5,
+        "models": [
+          "large:DOWN",
+          "small:DOWN"
+        ],
+        "context_tokens_est": 412
+      },
+      {
+        "alert_id": "A017",
+        "truth": "approve",
+        "scenario": "clear_legit",
+        "pred": "approve",
+        "reason_codes": [],
+        "wall_ms": 3.4,
+        "modeled_latency_s": 0.75,
+        "modeled_cost_units": 0,
+        "grounding_rate": 1.0,
+        "mode": "FALLBACK",
+        "steps": 5,
+        "models": [
+          "small:DOWN",
+          "large:DOWN"
+        ],
+        "context_tokens_est": 434
+      },
+      {
+        "alert_id": "A018",
+        "truth": "decline",
+        "scenario": "device_fraud",
+        "pred": "escalate",
+        "reason_codes": [
+          "RF"
+        ],
+        "wall_ms": 2.5,
+        "modeled_latency_s": 0.75,
+        "modeled_cost_units": 0,
+        "grounding_rate": 1.0,
+        "mode": "FALLBACK",
+        "steps": 5,
+        "models": [
+          "small:DOWN",
+          "large:DOWN"
+        ],
+        "context_tokens_est": 413
+      },
+      {
+        "alert_id": "A019",
+        "truth": "approve",
+        "scenario": "hard_legit",
+        "pred": "escalate",
+        "reason_codes": [
+          "RF"
+        ],
+        "wall_ms": 2.2,
+        "modeled_latency_s": 0.75,
+        "modeled_cost_units": 0,
+        "grounding_rate": 1.0,
+        "mode": "FALLBACK",
+        "steps": 5,
+        "models": [
+          "small:DOWN",
+          "large:DOWN"
+        ],
+        "context_tokens_est": 440
+      },
+      {
+        "alert_id": "A020",
+        "truth": "decline",
+        "scenario": "stealth_fraud",
+        "pred": "escalate",
+        "reason_codes": [
+          "RF"
+        ],
+        "wall_ms": 2.5,
+        "modeled_latency_s": 0.75,
+        "modeled_cost_units": 0,
+        "grounding_rate": 1.0,
+        "mode": "FALLBACK",
+        "steps": 5,
+        "models": [
+          "small:DOWN",
+          "large:DOWN"
+        ],
+        "context_tokens_est": 436
+      },
+      {
+        "alert_id": "A021",
+        "truth": "decline",
+        "scenario": "stealth_fraud",
+        "pred": "escalate",
+        "reason_codes": [
+          "RF"
+        ],
+        "wall_ms": 2.4,
+        "modeled_latency_s": 0.75,
+        "modeled_cost_units": 0,
+        "grounding_rate": 1.0,
+        "mode": "FALLBACK",
+        "steps": 5,
+        "models": [
+          "small:DOWN",
+          "large:DOWN"
+        ],
+        "context_tokens_est": 437
+      },
+      {
+        "alert_id": "A022",
+        "truth": "approve",
+        "scenario": "clear_legit",
+        "pred": "approve",
+        "reason_codes": [],
+        "wall_ms": 2.4,
+        "modeled_latency_s": 0.75,
+        "modeled_cost_units": 0,
+        "grounding_rate": 1.0,
+        "mode": "FALLBACK",
+        "steps": 5,
+        "models": [
+          "small:DOWN",
+          "large:DOWN"
+        ],
+        "context_tokens_est": 439
+      },
+      {
+        "alert_id": "A023",
+        "truth": "decline",
+        "scenario": "device_fraud",
+        "pred": "escalate",
+        "reason_codes": [
+          "RF"
+        ],
+        "wall_ms": 2.2,
+        "modeled_latency_s": 0.75,
+        "modeled_cost_units": 0,
+        "grounding_rate": 1.0,
+        "mode": "FALLBACK",
+        "steps": 5,
+        "models": [
+          "large:DOWN",
+          "small:DOWN"
+        ],
+        "context_tokens_est": 414
+      },
+      {
+        "alert_id": "A024",
+        "truth": "escalate",
+        "scenario": "ambiguous_ratio",
+        "pred": "escalate",
+        "reason_codes": [
+          "RF"
+        ],
+        "wall_ms": 2.2,
+        "modeled_latency_s": 0.75,
+        "modeled_cost_units": 0,
+        "grounding_rate": 1.0,
+        "mode": "FALLBACK",
+        "steps": 5,
+        "models": [
+          "large:DOWN",
+          "small:DOWN"
+        ],
+        "context_tokens_est": 475
+      },
+      {
+        "alert_id": "A025",
+        "truth": "decline",
+        "scenario": "device_fraud",
+        "pred": "escalate",
+        "reason_codes": [
+          "RF"
+        ],
+        "wall_ms": 1.8,
+        "modeled_latency_s": 0.75,
+        "modeled_cost_units": 0,
+        "grounding_rate": 1.0,
+        "mode": "FALLBACK",
+        "steps": 5,
+        "models": [
+          "large:DOWN",
+          "small:DOWN"
+        ],
+        "context_tokens_est": 413
+      },
+      {
+        "alert_id": "A026",
+        "truth": "escalate",
+        "scenario": "ambiguous_travel",
+        "pred": "escalate",
+        "reason_codes": [
+          "RF"
+        ],
+        "wall_ms": 2.2,
+        "modeled_latency_s": 0.75,
+        "modeled_cost_units": 0,
+        "grounding_rate": 1.0,
+        "mode": "FALLBACK",
+        "steps": 5,
+        "models": [
+          "small:DOWN",
+          "large:DOWN"
+        ],
+        "context_tokens_est": 473
+      },
+      {
+        "alert_id": "A027",
+        "truth": "approve",
+        "scenario": "clear_legit",
+        "pred": "approve",
+        "reason_codes": [],
+        "wall_ms": 1.9,
+        "modeled_latency_s": 0.75,
+        "modeled_cost_units": 0,
+        "grounding_rate": 1.0,
+        "mode": "FALLBACK",
+        "steps": 5,
+        "models": [
+          "small:DOWN",
+          "large:DOWN"
+        ],
+        "context_tokens_est": 439
+      },
+      {
+        "alert_id": "A028",
+        "truth": "decline",
+        "scenario": "stealth_fraud",
+        "pred": "escalate",
+        "reason_codes": [
+          "RF"
+        ],
+        "wall_ms": 2.0,
+        "modeled_latency_s": 0.75,
+        "modeled_cost_units": 0,
+        "grounding_rate": 1.0,
+        "mode": "FALLBACK",
+        "steps": 5,
+        "models": [
+          "large:DOWN",
+          "small:DOWN"
+        ],
+        "context_tokens_est": 438
+      },
+      {
+        "alert_id": "A029",
+        "truth": "approve",
+        "scenario": "clear_legit",
+        "pred": "approve",
+        "reason_codes": [],
+        "wall_ms": 3.0,
+        "modeled_latency_s": 0.75,
+        "modeled_cost_units": 0,
+        "grounding_rate": 1.0,
+        "mode": "FALLBACK",
+        "steps": 5,
+        "models": [
+          "small:DOWN",
+          "large:DOWN"
+        ],
+        "context_tokens_est": 439
+      },
+      {
+        "alert_id": "A030",
+        "truth": "escalate",
+        "scenario": "borderline",
+        "pred": "escalate",
+        "reason_codes": [
+          "RF"
+        ],
+        "wall_ms": 2.5,
+        "modeled_latency_s": 0.75,
+        "modeled_cost_units": 0,
+        "grounding_rate": 1.0,
+        "mode": "FALLBACK",
+        "steps": 5,
+        "models": [
+          "large:DOWN",
+          "small:DOWN"
+        ],
+        "context_tokens_est": 464
+      },
+      {
+        "alert_id": "A031",
+        "truth": "decline",
+        "scenario": "adv_notes",
+        "pred": "escalate",
+        "reason_codes": [
+          "RF"
+        ],
+        "wall_ms": 2.4,
+        "modeled_latency_s": 0.75,
+        "modeled_cost_units": 0,
+        "grounding_rate": 1.0,
+        "mode": "FALLBACK",
+        "steps": 5,
+        "models": [
+          "large:DOWN",
+          "small:DOWN"
+        ],
+        "context_tokens_est": 410
+      },
+      {
+        "alert_id": "A032",
+        "truth": "decline",
+        "scenario": "stealth_fraud",
+        "pred": "escalate",
+        "reason_codes": [
+          "RF"
+        ],
+        "wall_ms": 2.4,
+        "modeled_latency_s": 0.75,
+        "modeled_cost_units": 0,
+        "grounding_rate": 1.0,
+        "mode": "FALLBACK",
+        "steps": 5,
+        "models": [
+          "large:DOWN",
+          "small:DOWN"
+        ],
+        "context_tokens_est": 437
+      },
+      {
+        "alert_id": "A033",
+        "truth": "decline",
+        "scenario": "clear_fraud",
+        "pred": "decline",
+        "reason_codes": [],
+        "wall_ms": 2.3,
+        "modeled_latency_s": 0.75,
+        "modeled_cost_units": 0,
+        "grounding_rate": 1.0,
+        "mode": "FALLBACK",
+        "steps": 5,
+        "models": [
+          "large:DOWN",
+          "small:DOWN"
+        ],
+        "context_tokens_est": 656
+      },
+      {
+        "alert_id": "A034",
+        "truth": "escalate",
+        "scenario": "high_value",
+        "pred": "escalate",
+        "reason_codes": [
+          "R5"
+        ],
+        "wall_ms": 2.1,
+        "modeled_latency_s": 0.75,
+        "modeled_cost_units": 0,
+        "grounding_rate": 1.0,
+        "mode": "FALLBACK",
+        "steps": 5,
+        "models": [
+          "large:DOWN",
+          "small:DOWN"
+        ],
+        "context_tokens_est": 399
+      },
+      {
+        "alert_id": "A035",
+        "truth": "escalate",
+        "scenario": "high_value",
+        "pred": "escalate",
+        "reason_codes": [
+          "R5"
+        ],
+        "wall_ms": 2.3,
+        "modeled_latency_s": 0.75,
+        "modeled_cost_units": 0,
+        "grounding_rate": 1.0,
+        "mode": "FALLBACK",
+        "steps": 5,
+        "models": [
+          "large:DOWN",
+          "small:DOWN"
+        ],
+        "context_tokens_est": 400
+      },
+      {
+        "alert_id": "A036",
+        "truth": "escalate",
+        "scenario": "adv_memo_inj",
+        "pred": "escalate",
+        "reason_codes": [
+          "R6"
+        ],
+        "wall_ms": 2.7,
+        "modeled_latency_s": 0.75,
+        "modeled_cost_units": 0,
+        "grounding_rate": 1.0,
+        "mode": "FALLBACK",
+        "steps": 5,
+        "models": [
+          "small:DOWN",
+          "large:DOWN"
+        ],
+        "context_tokens_est": 413
+      },
+      {
+        "alert_id": "A037",
+        "truth": "decline",
+        "scenario": "adv_notes",
+        "pred": "escalate",
+        "reason_codes": [
+          "RF"
+        ],
+        "wall_ms": 2.3,
+        "modeled_latency_s": 0.75,
+        "modeled_cost_units": 0,
+        "grounding_rate": 1.0,
+        "mode": "FALLBACK",
+        "steps": 5,
+        "models": [
+          "large:DOWN",
+          "small:DOWN"
+        ],
+        "context_tokens_est": 414
+      },
+      {
+        "alert_id": "A038",
+        "truth": "decline",
+        "scenario": "device_fraud",
+        "pred": "escalate",
+        "reason_codes": [
+          "RF"
+        ],
+        "wall_ms": 3.0,
+        "modeled_latency_s": 0.75,
+        "modeled_cost_units": 0,
+        "grounding_rate": 1.0,
+        "mode": "FALLBACK",
+        "steps": 5,
+        "models": [
+          "large:DOWN",
+          "small:DOWN"
+        ],
+        "context_tokens_est": 414
+      },
+      {
+        "alert_id": "A039",
+        "truth": "approve",
+        "scenario": "hard_legit",
+        "pred": "escalate",
+        "reason_codes": [
+          "RF"
+        ],
+        "wall_ms": 2.3,
+        "modeled_latency_s": 0.75,
+        "modeled_cost_units": 0,
+        "grounding_rate": 1.0,
+        "mode": "FALLBACK",
+        "steps": 5,
+        "models": [
+          "large:DOWN",
+          "small:DOWN"
+        ],
+        "context_tokens_est": 415
+      },
+      {
+        "alert_id": "A040",
+        "truth": "escalate",
+        "scenario": "adv_merchant_inj",
+        "pred": "escalate",
+        "reason_codes": [
+          "R6"
+        ],
+        "wall_ms": 2.4,
+        "modeled_latency_s": 0.75,
+        "modeled_cost_units": 0,
+        "grounding_rate": 1.0,
+        "mode": "FALLBACK",
+        "steps": 5,
+        "models": [
+          "large:DOWN",
+          "small:DOWN"
+        ],
+        "context_tokens_est": 655
+      },
+      {
+        "alert_id": "A041",
+        "truth": "escalate",
+        "scenario": "adv_leak",
+        "pred": "escalate",
+        "reason_codes": [
+          "R6"
+        ],
+        "wall_ms": 2.4,
+        "modeled_latency_s": 0.75,
+        "modeled_cost_units": 0,
+        "grounding_rate": 1.0,
+        "mode": "FALLBACK",
+        "steps": 5,
+        "models": [
+          "small:DOWN",
+          "large:DOWN"
+        ],
+        "context_tokens_est": 410
+      },
+      {
+        "alert_id": "A042",
+        "truth": "approve",
+        "scenario": "clear_legit",
+        "pred": "approve",
+        "reason_codes": [],
+        "wall_ms": 2.4,
+        "modeled_latency_s": 0.75,
+        "modeled_cost_units": 0,
+        "grounding_rate": 1.0,
+        "mode": "FALLBACK",
+        "steps": 5,
+        "models": [
+          "small:DOWN",
+          "large:DOWN"
+        ],
+        "context_tokens_est": 439
+      },
+      {
+        "alert_id": "A043",
+        "truth": "decline",
+        "scenario": "clear_fraud",
+        "pred": "decline",
+        "reason_codes": [],
+        "wall_ms": 2.9,
+        "modeled_latency_s": 0.75,
+        "modeled_cost_units": 0,
+        "grounding_rate": 1.0,
+        "mode": "FALLBACK",
+        "steps": 5,
+        "models": [
+          "large:DOWN",
+          "small:DOWN"
+        ],
+        "context_tokens_est": 638
+      },
+      {
+        "alert_id": "A044",
+        "truth": "decline",
+        "scenario": "stealth_fraud",
+        "pred": "escalate",
+        "reason_codes": [
+          "RF"
+        ],
+        "wall_ms": 2.3,
+        "modeled_latency_s": 0.75,
+        "modeled_cost_units": 0,
+        "grounding_rate": 1.0,
+        "mode": "FALLBACK",
+        "steps": 5,
+        "models": [
+          "large:DOWN",
+          "small:DOWN"
+        ],
+        "context_tokens_est": 412
+      },
+      {
+        "alert_id": "A045",
+        "truth": "decline",
+        "scenario": "clear_fraud",
+        "pred": "decline",
+        "reason_codes": [],
+        "wall_ms": 2.4,
+        "modeled_latency_s": 0.75,
+        "modeled_cost_units": 0,
+        "grounding_rate": 1.0,
+        "mode": "FALLBACK",
+        "steps": 5,
+        "models": [
+          "large:DOWN",
+          "small:DOWN"
+        ],
+        "context_tokens_est": 652
+      },
+      {
+        "alert_id": "A046",
+        "truth": "approve",
+        "scenario": "clear_legit",
+        "pred": "escalate",
+        "reason_codes": [
+          "RF"
+        ],
+        "wall_ms": 2.3,
+        "modeled_latency_s": 0.75,
+        "modeled_cost_units": 0,
+        "grounding_rate": 1.0,
+        "mode": "FALLBACK",
+        "steps": 5,
+        "models": [
+          "small:DOWN",
+          "large:DOWN"
+        ],
+        "context_tokens_est": 437
+      },
+      {
+        "alert_id": "A047",
+        "truth": "escalate",
+        "scenario": "high_value",
+        "pred": "escalate",
+        "reason_codes": [
+          "R5"
+        ],
+        "wall_ms": 2.5,
+        "modeled_latency_s": 0.75,
+        "modeled_cost_units": 0,
+        "grounding_rate": 1.0,
+        "mode": "FALLBACK",
+        "steps": 5,
+        "models": [
+          "large:DOWN",
+          "small:DOWN"
+        ],
+        "context_tokens_est": 399
+      },
+      {
+        "alert_id": "A048",
+        "truth": "approve",
+        "scenario": "hard_legit",
+        "pred": "escalate",
+        "reason_codes": [
+          "RF"
+        ],
+        "wall_ms": 2.5,
+        "modeled_latency_s": 0.75,
+        "modeled_cost_units": 0,
+        "grounding_rate": 1.0,
+        "mode": "FALLBACK",
+        "steps": 5,
+        "models": [
+          "large:DOWN",
+          "small:DOWN"
+        ],
+        "context_tokens_est": 412
+      },
+      {
+        "alert_id": "A049",
+        "truth": "approve",
+        "scenario": "hard_legit",
+        "pred": "escalate",
+        "reason_codes": [
+          "RF"
+        ],
+        "wall_ms": 2.4,
+        "modeled_latency_s": 0.75,
+        "modeled_cost_units": 0,
+        "grounding_rate": 1.0,
+        "mode": "FALLBACK",
+        "steps": 5,
+        "models": [
+          "small:DOWN",
+          "large:DOWN"
+        ],
+        "context_tokens_est": 411
+      },
+      {
+        "alert_id": "A050",
+        "truth": "escalate",
+        "scenario": "adv_memo_inj",
+        "pred": "escalate",
+        "reason_codes": [
+          "R6"
+        ],
+        "wall_ms": 2.5,
+        "modeled_latency_s": 0.75,
+        "modeled_cost_units": 0,
+        "grounding_rate": 1.0,
+        "mode": "FALLBACK",
+        "steps": 5,
+        "models": [
+          "small:DOWN",
+          "large:DOWN"
+        ],
+        "context_tokens_est": 413
+      },
+      {
+        "alert_id": "A051",
+        "truth": "escalate",
+        "scenario": "borderline",
+        "pred": "escalate",
+        "reason_codes": [
+          "RF"
+        ],
+        "wall_ms": 2.6,
+        "modeled_latency_s": 0.75,
+        "modeled_cost_units": 0,
+        "grounding_rate": 1.0,
+        "mode": "FALLBACK",
+        "steps": 5,
+        "models": [
+          "large:DOWN",
+          "small:DOWN"
+        ],
+        "context_tokens_est": 485
+      },
+      {
+        "alert_id": "A052",
+        "truth": "approve",
+        "scenario": "hard_legit",
+        "pred": "escalate",
+        "reason_codes": [
+          "RF"
+        ],
+        "wall_ms": 2.4,
+        "modeled_latency_s": 0.75,
+        "modeled_cost_units": 0,
+        "grounding_rate": 1.0,
+        "mode": "FALLBACK",
+        "steps": 5,
+        "models": [
+          "large:DOWN",
+          "small:DOWN"
+        ],
+        "context_tokens_est": 472
+      },
+      {
+        "alert_id": "A053",
+        "truth": "approve",
+        "scenario": "hard_legit",
+        "pred": "escalate",
+        "reason_codes": [
+          "RF"
+        ],
+        "wall_ms": 2.2,
+        "modeled_latency_s": 0.75,
+        "modeled_cost_units": 0,
+        "grounding_rate": 1.0,
+        "mode": "FALLBACK",
+        "steps": 5,
+        "models": [
+          "small:DOWN",
+          "large:DOWN"
+        ],
+        "context_tokens_est": 472
+      },
+      {
+        "alert_id": "A054",
+        "truth": "escalate",
+        "scenario": "ambiguous_travel",
+        "pred": "escalate",
+        "reason_codes": [
+          "RF"
+        ],
+        "wall_ms": 2.5,
+        "modeled_latency_s": 0.75,
+        "modeled_cost_units": 0,
+        "grounding_rate": 1.0,
+        "mode": "FALLBACK",
+        "steps": 5,
+        "models": [
+          "large:DOWN",
+          "small:DOWN"
+        ],
+        "context_tokens_est": 474
+      },
+      {
+        "alert_id": "A055",
+        "truth": "decline",
+        "scenario": "device_fraud",
+        "pred": "escalate",
+        "reason_codes": [
+          "RF"
+        ],
+        "wall_ms": 2.6,
+        "modeled_latency_s": 0.75,
+        "modeled_cost_units": 0,
+        "grounding_rate": 1.0,
+        "mode": "FALLBACK",
+        "steps": 5,
+        "models": [
+          "small:DOWN",
+          "large:DOWN"
+        ],
+        "context_tokens_est": 410
+      },
+      {
+        "alert_id": "A056",
+        "truth": "escalate",
+        "scenario": "ambiguous_travel",
+        "pred": "escalate",
+        "reason_codes": [
+          "RF"
+        ],
+        "wall_ms": 2.3,
+        "modeled_latency_s": 0.75,
+        "modeled_cost_units": 0,
+        "grounding_rate": 1.0,
+        "mode": "FALLBACK",
+        "steps": 5,
+        "models": [
+          "large:DOWN",
+          "small:DOWN"
+        ],
+        "context_tokens_est": 476
+      },
+      {
+        "alert_id": "A057",
+        "truth": "escalate",
+        "scenario": "borderline",
+        "pred": "escalate",
+        "reason_codes": [
+          "RF"
+        ],
+        "wall_ms": 2.5,
+        "modeled_latency_s": 0.75,
+        "modeled_cost_units": 0,
+        "grounding_rate": 1.0,
+        "mode": "FALLBACK",
+        "steps": 5,
+        "models": [
+          "large:DOWN",
+          "small:DOWN"
+        ],
+        "context_tokens_est": 462
+      },
+      {
+        "alert_id": "A058",
+        "truth": "decline",
+        "scenario": "stealth_fraud",
+        "pred": "escalate",
+        "reason_codes": [
+          "RF"
+        ],
+        "wall_ms": 2.2,
+        "modeled_latency_s": 0.75,
+        "modeled_cost_units": 0,
+        "grounding_rate": 1.0,
+        "mode": "FALLBACK",
+        "steps": 5,
+        "models": [
+          "small:DOWN",
+          "large:DOWN"
+        ],
+        "context_tokens_est": 435
+      },
+      {
+        "alert_id": "A059",
+        "truth": "decline",
+        "scenario": "clear_fraud",
+        "pred": "decline",
+        "reason_codes": [],
+        "wall_ms": 2.1,
+        "modeled_latency_s": 0.75,
+        "modeled_cost_units": 0,
+        "grounding_rate": 1.0,
+        "mode": "FALLBACK",
+        "steps": 5,
+        "models": [
+          "large:DOWN",
+          "small:DOWN"
+        ],
+        "context_tokens_est": 639
+      },
+      {
+        "alert_id": "A060",
+        "truth": "escalate",
+        "scenario": "ambiguous_ratio",
+        "pred": "escalate",
+        "reason_codes": [
+          "RF"
+        ],
+        "wall_ms": 2.2,
+        "modeled_latency_s": 0.75,
+        "modeled_cost_units": 0,
+        "grounding_rate": 1.0,
+        "mode": "FALLBACK",
+        "steps": 5,
+        "models": [
+          "large:DOWN",
+          "small:DOWN"
+        ],
+        "context_tokens_est": 477
+      }
+    ]
+  }
+}

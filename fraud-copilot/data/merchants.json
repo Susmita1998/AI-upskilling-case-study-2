@@ -1,0 +1,418 @@
+[
+  {
+    "merchant_id": "M001",
+    "name": "Metro Pharmacy 1",
+    "kind": "safe",
+    "category": "restaurant",
+    "risk_score": 7,
+    "chargeback_rate": 0.0023
+  },
+  {
+    "merchant_id": "M002",
+    "name": "Green Express 2",
+    "kind": "safe",
+    "category": "transit",
+    "risk_score": 8,
+    "chargeback_rate": 0.0116
+  },
+  {
+    "merchant_id": "M003",
+    "name": "Metro Pharmacy 3",
+    "kind": "safe",
+    "category": "grocery",
+    "risk_score": 17,
+    "chargeback_rate": 0.0024
+  },
+  {
+    "merchant_id": "M004",
+    "name": "Metro Outlet 4",
+    "kind": "safe",
+    "category": "transit",
+    "risk_score": 20,
+    "chargeback_rate": 0.0098
+  },
+  {
+    "merchant_id": "M005",
+    "name": "Sunny Market 5",
+    "kind": "safe",
+    "category": "transit",
+    "risk_score": 17,
+    "chargeback_rate": 0.0049
+  },
+  {
+    "merchant_id": "M006",
+    "name": "Sunny Bistro 6",
+    "kind": "safe",
+    "category": "restaurant",
+    "risk_score": 9,
+    "chargeback_rate": 0.0111
+  },
+  {
+    "merchant_id": "M007",
+    "name": "Green Fuel 7",
+    "kind": "safe",
+    "category": "restaurant",
+    "risk_score": 10,
+    "chargeback_rate": 0.0144
+  },
+  {
+    "merchant_id": "M008",
+    "name": "Maple Transit 8",
+    "kind": "safe",
+    "category": "restaurant",
+    "risk_score": 16,
+    "chargeback_rate": 0.0033
+  },
+  {
+    "merchant_id": "M009",
+    "name": "Green Cafe 9",
+    "kind": "safe",
+    "category": "transit",
+    "risk_score": 5,
+    "chargeback_rate": 0.0115
+  },
+  {
+    "merchant_id": "M010",
+    "name": "Urban Express 10",
+    "kind": "safe",
+    "category": "transit",
+    "risk_score": 6,
+    "chargeback_rate": 0.0092
+  },
+  {
+    "merchant_id": "M011",
+    "name": "Metro Transit 11",
+    "kind": "safe",
+    "category": "grocery",
+    "risk_score": 10,
+    "chargeback_rate": 0.0112
+  },
+  {
+    "merchant_id": "M012",
+    "name": "Royal Transit 12",
+    "kind": "safe",
+    "category": "grocery",
+    "risk_score": 6,
+    "chargeback_rate": 0.0131
+  },
+  {
+    "merchant_id": "M013",
+    "name": "Prime Mart 13",
+    "kind": "safe",
+    "category": "restaurant",
+    "risk_score": 18,
+    "chargeback_rate": 0.0103
+  },
+  {
+    "merchant_id": "M014",
+    "name": "Green Express 14",
+    "kind": "safe",
+    "category": "restaurant",
+    "risk_score": 15,
+    "chargeback_rate": 0.0047
+  },
+  {
+    "merchant_id": "M015",
+    "name": "Prime Depot 15",
+    "kind": "safe",
+    "category": "fuel",
+    "risk_score": 9,
+    "chargeback_rate": 0.0089
+  },
+  {
+    "merchant_id": "M016",
+    "name": "Metro Mart 16",
+    "kind": "safe",
+    "category": "transit",
+    "risk_score": 16,
+    "chargeback_rate": 0.0055
+  },
+  {
+    "merchant_id": "M017",
+    "name": "Urban Cafe 17",
+    "kind": "safe",
+    "category": "grocery",
+    "risk_score": 5,
+    "chargeback_rate": 0.005
+  },
+  {
+    "merchant_id": "M018",
+    "name": "Urban Pharmacy 18",
+    "kind": "safe",
+    "category": "transit",
+    "risk_score": 12,
+    "chargeback_rate": 0.0029
+  },
+  {
+    "merchant_id": "M019",
+    "name": "Prime Transit 19",
+    "kind": "safe",
+    "category": "pharmacy",
+    "risk_score": 19,
+    "chargeback_rate": 0.0071
+  },
+  {
+    "merchant_id": "M020",
+    "name": "Nova Transit 20",
+    "kind": "safe",
+    "category": "transit",
+    "risk_score": 8,
+    "chargeback_rate": 0.0052
+  },
+  {
+    "merchant_id": "M021",
+    "name": "Royal Mart 21",
+    "kind": "safe",
+    "category": "transit",
+    "risk_score": 22,
+    "chargeback_rate": 0.0076
+  },
+  {
+    "merchant_id": "M022",
+    "name": "Nova Depot 22",
+    "kind": "safe",
+    "category": "fuel",
+    "risk_score": 11,
+    "chargeback_rate": 0.015
+  },
+  {
+    "merchant_id": "M023",
+    "name": "Prime Bistro 23",
+    "kind": "safe",
+    "category": "grocery",
+    "risk_score": 6,
+    "chargeback_rate": 0.0118
+  },
+  {
+    "merchant_id": "M024",
+    "name": "Royal Express 24",
+    "kind": "safe",
+    "category": "pharmacy",
+    "risk_score": 17,
+    "chargeback_rate": 0.0098
+  },
+  {
+    "merchant_id": "M025",
+    "name": "Blue Fuel 25",
+    "kind": "neutral",
+    "category": "transit",
+    "risk_score": 44,
+    "chargeback_rate": 0.0232
+  },
+  {
+    "merchant_id": "M026",
+    "name": "Green Transit 26",
+    "kind": "neutral",
+    "category": "restaurant",
+    "risk_score": 47,
+    "chargeback_rate": 0.0288
+  },
+  {
+    "merchant_id": "M027",
+    "name": "Sunny Outlet 27",
+    "kind": "neutral",
+    "category": "grocery",
+    "risk_score": 43,
+    "chargeback_rate": 0.014
+  },
+  {
+    "merchant_id": "M028",
+    "name": "Sunny Outlet 28",
+    "kind": "neutral",
+    "category": "grocery",
+    "risk_score": 35,
+    "chargeback_rate": 0.0227
+  },
+  {
+    "merchant_id": "M029",
+    "name": "Nova Outlet 29",
+    "kind": "neutral",
+    "category": "fuel",
+    "risk_score": 36,
+    "chargeback_rate": 0.0138
+  },
+  {
+    "merchant_id": "M030",
+    "name": "Blue Fuel 30",
+    "kind": "neutral",
+    "category": "pharmacy",
+    "risk_score": 30,
+    "chargeback_rate": 0.025
+  },
+  {
+    "merchant_id": "M031",
+    "name": "Metro Market 31",
+    "kind": "neutral",
+    "category": "restaurant",
+    "risk_score": 41,
+    "chargeback_rate": 0.032
+  },
+  {
+    "merchant_id": "M032",
+    "name": "Green Depot 32",
+    "kind": "neutral",
+    "category": "grocery",
+    "risk_score": 37,
+    "chargeback_rate": 0.032
+  },
+  {
+    "merchant_id": "M033",
+    "name": "Prime Bistro 33",
+    "kind": "neutral",
+    "category": "transit",
+    "risk_score": 32,
+    "chargeback_rate": 0.0344
+  },
+  {
+    "merchant_id": "M034",
+    "name": "Sunny Outlet 34",
+    "kind": "neutral",
+    "category": "fuel",
+    "risk_score": 45,
+    "chargeback_rate": 0.0337
+  },
+  {
+    "merchant_id": "M035",
+    "name": "Metro Outlet 35",
+    "kind": "watch",
+    "category": "electronics",
+    "risk_score": 61,
+    "chargeback_rate": 0.0306
+  },
+  {
+    "merchant_id": "M036",
+    "name": "Royal Mart 36",
+    "kind": "watch",
+    "category": "electronics",
+    "risk_score": 55,
+    "chargeback_rate": 0.0378
+  },
+  {
+    "merchant_id": "M037",
+    "name": "Swift Fuel 37",
+    "kind": "watch",
+    "category": "electronics",
+    "risk_score": 59,
+    "chargeback_rate": 0.0425
+  },
+  {
+    "merchant_id": "M038",
+    "name": "Urban Market 38",
+    "kind": "watch",
+    "category": "electronics",
+    "risk_score": 55,
+    "chargeback_rate": 0.0256
+  },
+  {
+    "merchant_id": "M039",
+    "name": "Maple Pharmacy 39",
+    "kind": "watch",
+    "category": "electronics",
+    "risk_score": 61,
+    "chargeback_rate": 0.0338
+  },
+  {
+    "merchant_id": "M040",
+    "name": "Blue Pharmacy 40",
+    "kind": "watch",
+    "category": "electronics",
+    "risk_score": 52,
+    "chargeback_rate": 0.0218
+  },
+  {
+    "merchant_id": "M041",
+    "name": "Green Outlet 41",
+    "kind": "risky",
+    "category": "crypto_exchange",
+    "risk_score": 74,
+    "chargeback_rate": 0.1415
+  },
+  {
+    "merchant_id": "M042",
+    "name": "Metro Outlet 42",
+    "kind": "risky",
+    "category": "jewelry",
+    "risk_score": 79,
+    "chargeback_rate": 0.0851
+  },
+  {
+    "merchant_id": "M043",
+    "name": "Maple Depot 43",
+    "kind": "risky",
+    "category": "wire_transfer",
+    "risk_score": 76,
+    "chargeback_rate": 0.1251
+  },
+  {
+    "merchant_id": "M044",
+    "name": "Metro Fuel 44",
+    "kind": "risky",
+    "category": "jewelry",
+    "risk_score": 79,
+    "chargeback_rate": 0.1306
+  },
+  {
+    "merchant_id": "M045",
+    "name": "Royal Cafe 45",
+    "kind": "risky",
+    "category": "crypto_exchange",
+    "risk_score": 75,
+    "chargeback_rate": 0.1193
+  },
+  {
+    "merchant_id": "M046",
+    "name": "Green Market 46",
+    "kind": "risky",
+    "category": "gift_cards",
+    "risk_score": 86,
+    "chargeback_rate": 0.1377
+  },
+  {
+    "merchant_id": "M047",
+    "name": "Metro Pharmacy 47",
+    "kind": "risky",
+    "category": "gift_cards",
+    "risk_score": 84,
+    "chargeback_rate": 0.1255
+  },
+  {
+    "merchant_id": "M048",
+    "name": "Royal Bistro 48",
+    "kind": "risky",
+    "category": "electronics",
+    "risk_score": 78,
+    "chargeback_rate": 0.1083
+  },
+  {
+    "merchant_id": "M049",
+    "name": "Swift Outlet 49",
+    "kind": "risky",
+    "category": "gift_cards",
+    "risk_score": 80,
+    "chargeback_rate": 0.1016
+  },
+  {
+    "merchant_id": "M050",
+    "name": "Blue Fuel 50",
+    "kind": "risky",
+    "category": "wire_transfer",
+    "risk_score": 75,
+    "chargeback_rate": 0.0646
+  },
+  {
+    "merchant_id": "M051",
+    "name": "Swift Pharmacy 51",
+    "kind": "risky",
+    "category": "jewelry",
+    "risk_score": 79,
+    "chargeback_rate": 0.075
+  },
+  {
+    "merchant_id": "M052",
+    "name": "Royal Market 52",
+    "kind": "risky",
+    "category": "electronics",
+    "risk_score": 84,
+    "chargeback_rate": 0.1412
+  }
+]

@@ -1,0 +1,569 @@
+{
+  "D0001": {
+    "first_seen_days": 865,
+    "linked_cards": 1,
+    "emulator": false,
+    "vpn": false,
+    "device_id": "D0001",
+    "linked_card_ids": []
+  },
+  "D0002": {
+    "first_seen_days": 81,
+    "linked_cards": 1,
+    "emulator": false,
+    "vpn": false,
+    "device_id": "D0002",
+    "linked_card_ids": []
+  },
+  "D0003": {
+    "first_seen_days": 1,
+    "linked_cards": 7,
+    "emulator": true,
+    "vpn": true,
+    "device_id": "D0003",
+    "linked_card_ids": [
+      "C0049",
+      "C0048",
+      "C0044",
+      "C0041",
+      "C0046",
+      "C0059"
+    ]
+  },
+  "D0004": {
+    "first_seen_days": 530,
+    "linked_cards": 1,
+    "emulator": false,
+    "vpn": false,
+    "device_id": "D0004",
+    "linked_card_ids": []
+  },
+  "D0005": {
+    "first_seen_days": 0,
+    "linked_cards": 6,
+    "emulator": true,
+    "vpn": true,
+    "device_id": "D0005",
+    "linked_card_ids": [
+      "C0056",
+      "C0050",
+      "C0058",
+      "C0041",
+      "C0044"
+    ]
+  },
+  "D0006": {
+    "first_seen_days": 104,
+    "linked_cards": 2,
+    "emulator": false,
+    "vpn": false,
+    "device_id": "D0006",
+    "linked_card_ids": [
+      "C0051"
+    ]
+  },
+  "D0007": {
+    "first_seen_days": 43,
+    "linked_cards": 2,
+    "emulator": false,
+    "vpn": false,
+    "device_id": "D0007",
+    "linked_card_ids": [
+      "C0041"
+    ]
+  },
+  "D0008": {
+    "first_seen_days": 66,
+    "linked_cards": 1,
+    "emulator": false,
+    "vpn": false,
+    "device_id": "D0008",
+    "linked_card_ids": []
+  },
+  "D0009": {
+    "first_seen_days": 757,
+    "linked_cards": 1,
+    "emulator": false,
+    "vpn": false,
+    "device_id": "D0009",
+    "linked_card_ids": []
+  },
+  "D0010": {
+    "first_seen_days": 626,
+    "linked_cards": 1,
+    "emulator": false,
+    "vpn": false,
+    "device_id": "D0010",
+    "linked_card_ids": []
+  },
+  "D0011": {
+    "first_seen_days": 451,
+    "linked_cards": 1,
+    "emulator": false,
+    "vpn": false,
+    "device_id": "D0011",
+    "linked_card_ids": []
+  },
+  "D0012": {
+    "first_seen_days": 687,
+    "linked_cards": 1,
+    "emulator": false,
+    "vpn": false,
+    "device_id": "D0012",
+    "linked_card_ids": []
+  },
+  "D0013": {
+    "first_seen_days": 524,
+    "linked_cards": 1,
+    "emulator": false,
+    "vpn": false,
+    "device_id": "D0013",
+    "linked_card_ids": []
+  },
+  "D0014": {
+    "first_seen_days": 57,
+    "linked_cards": 1,
+    "emulator": false,
+    "vpn": false,
+    "device_id": "D0014",
+    "linked_card_ids": []
+  },
+  "D0015": {
+    "first_seen_days": 663,
+    "linked_cards": 1,
+    "emulator": false,
+    "vpn": false,
+    "device_id": "D0015",
+    "linked_card_ids": []
+  },
+  "D0016": {
+    "first_seen_days": 2,
+    "linked_cards": 8,
+    "emulator": false,
+    "vpn": true,
+    "device_id": "D0016",
+    "linked_card_ids": [
+      "C0046",
+      "C0058",
+      "C0060",
+      "C0056",
+      "C0050",
+      "C0043",
+      "C0055"
+    ]
+  },
+  "D0017": {
+    "first_seen_days": 745,
+    "linked_cards": 1,
+    "emulator": false,
+    "vpn": false,
+    "device_id": "D0017",
+    "linked_card_ids": []
+  },
+  "D0018": {
+    "first_seen_days": 2,
+    "linked_cards": 5,
+    "emulator": false,
+    "vpn": true,
+    "device_id": "D0018",
+    "linked_card_ids": [
+      "C0050",
+      "C0046",
+      "C0049",
+      "C0043"
+    ]
+  },
+  "D0019": {
+    "first_seen_days": 821,
+    "linked_cards": 1,
+    "emulator": false,
+    "vpn": false,
+    "device_id": "D0019",
+    "linked_card_ids": []
+  },
+  "D0020": {
+    "first_seen_days": 329,
+    "linked_cards": 1,
+    "emulator": false,
+    "vpn": false,
+    "device_id": "D0020",
+    "linked_card_ids": []
+  },
+  "D0021": {
+    "first_seen_days": 759,
+    "linked_cards": 1,
+    "emulator": false,
+    "vpn": false,
+    "device_id": "D0021",
+    "linked_card_ids": []
+  },
+  "D0022": {
+    "first_seen_days": 817,
+    "linked_cards": 1,
+    "emulator": false,
+    "vpn": false,
+    "device_id": "D0022",
+    "linked_card_ids": []
+  },
+  "D0023": {
+    "first_seen_days": 2,
+    "linked_cards": 5,
+    "emulator": false,
+    "vpn": true,
+    "device_id": "D0023",
+    "linked_card_ids": [
+      "C0058",
+      "C0041",
+      "C0053",
+      "C0052"
+    ]
+  },
+  "D0024": {
+    "first_seen_days": 345,
+    "linked_cards": 1,
+    "emulator": false,
+    "vpn": false,
+    "device_id": "D0024",
+    "linked_card_ids": []
+  },
+  "D0025": {
+    "first_seen_days": 1,
+    "linked_cards": 4,
+    "emulator": false,
+    "vpn": true,
+    "device_id": "D0025",
+    "linked_card_ids": [
+      "C0059",
+      "C0048",
+      "C0046"
+    ]
+  },
+  "D0026": {
+    "first_seen_days": 469,
+    "linked_cards": 1,
+    "emulator": false,
+    "vpn": false,
+    "device_id": "D0026",
+    "linked_card_ids": []
+  },
+  "D0027": {
+    "first_seen_days": 302,
+    "linked_cards": 1,
+    "emulator": false,
+    "vpn": false,
+    "device_id": "D0027",
+    "linked_card_ids": []
+  },
+  "D0028": {
+    "first_seen_days": 326,
+    "linked_cards": 1,
+    "emulator": false,
+    "vpn": false,
+    "device_id": "D0028",
+    "linked_card_ids": []
+  },
+  "D0029": {
+    "first_seen_days": 55,
+    "linked_cards": 2,
+    "emulator": false,
+    "vpn": false,
+    "device_id": "D0029",
+    "linked_card_ids": [
+      "C0050"
+    ]
+  },
+  "D0030": {
+    "first_seen_days": 27,
+    "linked_cards": 1,
+    "emulator": false,
+    "vpn": false,
+    "device_id": "D0030",
+    "linked_card_ids": []
+  },
+  "D0031": {
+    "first_seen_days": 2,
+    "linked_cards": 4,
+    "emulator": true,
+    "vpn": true,
+    "device_id": "D0031",
+    "linked_card_ids": [
+      "C0044",
+      "C0054",
+      "C0055"
+    ]
+  },
+  "D0032": {
+    "first_seen_days": 76,
+    "linked_cards": 2,
+    "emulator": false,
+    "vpn": false,
+    "device_id": "D0032",
+    "linked_card_ids": [
+      "C0043"
+    ]
+  },
+  "D0033": {
+    "first_seen_days": 115,
+    "linked_cards": 1,
+    "emulator": false,
+    "vpn": true,
+    "device_id": "D0033",
+    "linked_card_ids": []
+  },
+  "D0034": {
+    "first_seen_days": 377,
+    "linked_cards": 1,
+    "emulator": false,
+    "vpn": false,
+    "device_id": "D0034",
+    "linked_card_ids": []
+  },
+  "D0035": {
+    "first_seen_days": 663,
+    "linked_cards": 1,
+    "emulator": false,
+    "vpn": false,
+    "device_id": "D0035",
+    "linked_card_ids": []
+  },
+  "D0036": {
+    "first_seen_days": 418,
+    "linked_cards": 1,
+    "emulator": false,
+    "vpn": false,
+    "device_id": "D0036",
+    "linked_card_ids": []
+  },
+  "D0037": {
+    "first_seen_days": 1,
+    "linked_cards": 9,
+    "emulator": true,
+    "vpn": true,
+    "device_id": "D0037",
+    "linked_card_ids": [
+      "C0051",
+      "C0041",
+      "C0053",
+      "C0044",
+      "C0059",
+      "C0060",
+      "C0052",
+      "C0050"
+    ]
+  },
+  "D0038": {
+    "first_seen_days": 0,
+    "linked_cards": 6,
+    "emulator": true,
+    "vpn": true,
+    "device_id": "D0038",
+    "linked_card_ids": [
+      "C0051",
+      "C0050",
+      "C0045",
+      "C0052",
+      "C0060"
+    ]
+  },
+  "D0039": {
+    "first_seen_days": 67,
+    "linked_cards": 1,
+    "emulator": false,
+    "vpn": true,
+    "device_id": "D0039",
+    "linked_card_ids": []
+  },
+  "D0040": {
+    "first_seen_days": 0,
+    "linked_cards": 5,
+    "emulator": true,
+    "vpn": true,
+    "device_id": "D0040",
+    "linked_card_ids": [
+      "C0045",
+      "C0044",
+      "C0041",
+      "C0047"
+    ]
+  },
+  "D0041": {
+    "first_seen_days": 579,
+    "linked_cards": 1,
+    "emulator": false,
+    "vpn": false,
+    "device_id": "D0041",
+    "linked_card_ids": []
+  },
+  "D0042": {
+    "first_seen_days": 762,
+    "linked_cards": 1,
+    "emulator": false,
+    "vpn": false,
+    "device_id": "D0042",
+    "linked_card_ids": []
+  },
+  "D0043": {
+    "first_seen_days": 67,
+    "linked_cards": 2,
+    "emulator": false,
+    "vpn": false,
+    "device_id": "D0043",
+    "linked_card_ids": [
+      "C0059"
+    ]
+  },
+  "D0044": {
+    "first_seen_days": 27,
+    "linked_cards": 1,
+    "emulator": false,
+    "vpn": false,
+    "device_id": "D0044",
+    "linked_card_ids": []
+  },
+  "D0045": {
+    "first_seen_days": 89,
+    "linked_cards": 2,
+    "emulator": false,
+    "vpn": false,
+    "device_id": "D0045",
+    "linked_card_ids": [
+      "C0045"
+    ]
+  },
+  "D0046": {
+    "first_seen_days": 61,
+    "linked_cards": 1,
+    "emulator": false,
+    "vpn": true,
+    "device_id": "D0046",
+    "linked_card_ids": []
+  },
+  "D0047": {
+    "first_seen_days": 243,
+    "linked_cards": 1,
+    "emulator": false,
+    "vpn": false,
+    "device_id": "D0047",
+    "linked_card_ids": []
+  },
+  "D0048": {
+    "first_seen_days": 102,
+    "linked_cards": 2,
+    "emulator": false,
+    "vpn": true,
+    "device_id": "D0048",
+    "linked_card_ids": [
+      "C0057"
+    ]
+  },
+  "D0049": {
+    "first_seen_days": 72,
+    "linked_cards": 2,
+    "emulator": false,
+    "vpn": false,
+    "device_id": "D0049",
+    "linked_card_ids": [
+      "C0051"
+    ]
+  },
+  "D0050": {
+    "first_seen_days": 432,
+    "linked_cards": 1,
+    "emulator": false,
+    "vpn": false,
+    "device_id": "D0050",
+    "linked_card_ids": []
+  },
+  "D0051": {
+    "first_seen_days": 108,
+    "linked_cards": 1,
+    "emulator": false,
+    "vpn": false,
+    "device_id": "D0051",
+    "linked_card_ids": []
+  },
+  "D0052": {
+    "first_seen_days": 356,
+    "linked_cards": 1,
+    "emulator": false,
+    "vpn": false,
+    "device_id": "D0052",
+    "linked_card_ids": []
+  },
+  "D0053": {
+    "first_seen_days": 51,
+    "linked_cards": 2,
+    "emulator": false,
+    "vpn": false,
+    "device_id": "D0053",
+    "linked_card_ids": [
+      "C0042"
+    ]
+  },
+  "D0054": {
+    "first_seen_days": 374,
+    "linked_cards": 1,
+    "emulator": false,
+    "vpn": false,
+    "device_id": "D0054",
+    "linked_card_ids": []
+  },
+  "D0055": {
+    "first_seen_days": 0,
+    "linked_cards": 6,
+    "emulator": true,
+    "vpn": true,
+    "device_id": "D0055",
+    "linked_card_ids": [
+      "C0044",
+      "C0049",
+      "C0051",
+      "C0057",
+      "C0054"
+    ]
+  },
+  "D0056": {
+    "first_seen_days": 749,
+    "linked_cards": 1,
+    "emulator": false,
+    "vpn": false,
+    "device_id": "D0056",
+    "linked_card_ids": []
+  },
+  "D0057": {
+    "first_seen_days": 117,
+    "linked_cards": 2,
+    "emulator": false,
+    "vpn": false,
+    "device_id": "D0057",
+    "linked_card_ids": [
+      "C0047"
+    ]
+  },
+  "D0058": {
+    "first_seen_days": 34,
+    "linked_cards": 2,
+    "emulator": false,
+    "vpn": false,
+    "device_id": "D0058",
+    "linked_card_ids": [
+      "C0046"
+    ]
+  },
+  "D0059": {
+    "first_seen_days": 65,
+    "linked_cards": 1,
+    "emulator": false,
+    "vpn": false,
+    "device_id": "D0059",
+    "linked_card_ids": []
+  },
+  "D0060": {
+    "first_seen_days": 824,
+    "linked_cards": 1,
+    "emulator": false,
+    "vpn": false,
+    "device_id": "D0060",
+    "linked_card_ids": []
+  }
+}

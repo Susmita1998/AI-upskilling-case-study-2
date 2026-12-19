@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+records/*.json
+logs/tool_calls.jsonl
+logs/version_history.jsonl
+.env

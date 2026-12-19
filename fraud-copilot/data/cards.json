@@ -1,0 +1,482 @@
+{
+  "C0041": {
+    "card_id": "C0041",
+    "home_country": "IN",
+    "avg_amount": 53.48,
+    "cardholder_name": "Jamie Mockwell",
+    "email": "customer41@example.test",
+    "address": "41 Example Street"
+  },
+  "C0042": {
+    "card_id": "C0042",
+    "home_country": "FR",
+    "avg_amount": 143.01,
+    "cardholder_name": "Sam Dummyton",
+    "email": "customer42@example.test",
+    "address": "42 Example Street"
+  },
+  "C0043": {
+    "card_id": "C0043",
+    "home_country": "FR",
+    "avg_amount": 120.49,
+    "cardholder_name": "Morgan Testperson",
+    "email": "customer43@example.test",
+    "address": "43 Example Street"
+  },
+  "C0044": {
+    "card_id": "C0044",
+    "home_country": "FR",
+    "avg_amount": 171.55,
+    "cardholder_name": "Alex Mockwell",
+    "email": "customer44@example.test",
+    "address": "44 Example Street"
+  },
+  "C0045": {
+    "card_id": "C0045",
+    "home_country": "FR",
+    "avg_amount": 56.97,
+    "cardholder_name": "Quinn Testperson",
+    "email": "customer45@example.test",
+    "address": "45 Example Street"
+  },
+  "C0046": {
+    "card_id": "C0046",
+    "home_country": "IN",
+    "avg_amount": 100.9,
+    "cardholder_name": "Avery Samplesmith",
+    "email": "customer46@example.test",
+    "address": "46 Example Street"
+  },
+  "C0047": {
+    "card_id": "C0047",
+    "home_country": "US",
+    "avg_amount": 6602.04,
+    "cardholder_name": "Taylor Fakename",
+    "email": "customer47@example.test",
+    "address": "47 Example Street"
+  },
+  "C0048": {
+    "card_id": "C0048",
+    "home_country": "DE",
+    "avg_amount": 170.32,
+    "cardholder_name": "Alex Fakename",
+    "email": "customer48@example.test",
+    "address": "48 Example Street"
+  },
+  "C0049": {
+    "card_id": "C0049",
+    "home_country": "IN",
+    "avg_amount": 129.85,
+    "cardholder_name": "Casey Dummyton",
+    "email": "customer49@example.test",
+    "address": "49 Example Street"
+  },
+  "C0050": {
+    "card_id": "C0050",
+    "home_country": "DE",
+    "avg_amount": 174.63,
+    "cardholder_name": "Jamie Demoson",
+    "email": "customer50@example.test",
+    "address": "50 Example Street"
+  },
+  "C0051": {
+    "card_id": "C0051",
+    "home_country": "GB",
+    "avg_amount": 85.76,
+    "cardholder_name": "Taylor Testperson",
+    "email": "customer51@example.test",
+    "address": "51 Example Street"
+  },
+  "C0052": {
+    "card_id": "C0052",
+    "home_country": "US",
+    "avg_amount": 92.72,
+    "cardholder_name": "Avery Fakename",
+    "email": "customer52@example.test",
+    "address": "52 Example Street"
+  },
+  "C0053": {
+    "card_id": "C0053",
+    "home_country": "GB",
+    "avg_amount": 160.76,
+    "cardholder_name": "Morgan Dummyton",
+    "email": "customer53@example.test",
+    "address": "53 Example Street"
+  },
+  "C0054": {
+    "card_id": "C0054",
+    "home_country": "IN",
+    "avg_amount": 115.06,
+    "cardholder_name": "Alex Mockwell",
+    "email": "customer54@example.test",
+    "address": "54 Example Street"
+  },
+  "C0055": {
+    "card_id": "C0055",
+    "home_country": "US",
+    "avg_amount": 98.74,
+    "cardholder_name": "Morgan Dummyton",
+    "email": "customer55@example.test",
+    "address": "55 Example Street"
+  },
+  "C0056": {
+    "card_id": "C0056",
+    "home_country": "IN",
+    "avg_amount": 178.21,
+    "cardholder_name": "Jamie Dummyton",
+    "email": "customer56@example.test",
+    "address": "56 Example Street"
+  },
+  "C0057": {
+    "card_id": "C0057",
+    "home_country": "DE",
+    "avg_amount": 117.72,
+    "cardholder_name": "Alex Testperson",
+    "email": "customer57@example.test",
+    "address": "57 Example Street"
+  },
+  "C0058": {
+    "card_id": "C0058",
+    "home_country": "US",
+    "avg_amount": 42.14,
+    "cardholder_name": "Quinn Mockwell",
+    "email": "customer58@example.test",
+    "address": "58 Example Street"
+  },
+  "C0059": {
+    "card_id": "C0059",
+    "home_country": "US",
+    "avg_amount": 150.94,
+    "cardholder_name": "Avery Demoson",
+    "email": "customer59@example.test",
+    "address": "59 Example Street"
+  },
+  "C0060": {
+    "card_id": "C0060",
+    "home_country": "FR",
+    "avg_amount": 96.84,
+    "cardholder_name": "Casey Mockwell",
+    "email": "customer60@example.test",
+    "address": "60 Example Street"
+  },
+  "C0001": {
+    "card_id": "C0001",
+    "home_country": "GB",
+    "avg_amount": 65.32,
+    "cardholder_name": "Quinn Testperson",
+    "email": "customer1@example.test",
+    "address": "1 Example Street"
+  },
+  "C0002": {
+    "card_id": "C0002",
+    "home_country": "IN",
+    "avg_amount": 40.74,
+    "cardholder_name": "Sam Fakename",
+    "email": "customer2@example.test",
+    "address": "2 Example Street"
+  },
+  "C0003": {
+    "card_id": "C0003",
+    "home_country": "IN",
+    "avg_amount": 95.75,
+    "cardholder_name": "Avery Demoson",
+    "email": "customer3@example.test",
+    "address": "3 Example Street"
+  },
+  "C0004": {
+    "card_id": "C0004",
+    "home_country": "GB",
+    "avg_amount": 57.17,
+    "cardholder_name": "Sam Demoson",
+    "email": "customer4@example.test",
+    "address": "4 Example Street"
+  },
+  "C0005": {
+    "card_id": "C0005",
+    "home_country": "DE",
+    "avg_amount": 57.52,
+    "cardholder_name": "Morgan Mockwell",
+    "email": "customer5@example.test",
+    "address": "5 Example Street"
+  },
+  "C0006": {
+    "card_id": "C0006",
+    "home_country": "IN",
+    "avg_amount": 80.4,
+    "cardholder_name": "Casey Mockwell",
+    "email": "customer6@example.test",
+    "address": "6 Example Street"
+  },
+  "C0007": {
+    "card_id": "C0007",
+    "home_country": "DE",
+    "avg_amount": 118.13,
+    "cardholder_name": "Taylor Samplesmith",
+    "email": "customer7@example.test",
+    "address": "7 Example Street"
+  },
+  "C0008": {
+    "card_id": "C0008",
+    "home_country": "FR",
+    "avg_amount": 78.2,
+    "cardholder_name": "Sam Samplesmith",
+    "email": "customer8@example.test",
+    "address": "8 Example Street"
+  },
+  "C0009": {
+    "card_id": "C0009",
+    "home_country": "GB",
+    "avg_amount": 85.94,
+    "cardholder_name": "Avery Demoson",
+    "email": "customer9@example.test",
+    "address": "9 Example Street"
+  },
+  "C0010": {
+    "card_id": "C0010",
+    "home_country": "GB",
+    "avg_amount": 171.24,
+    "cardholder_name": "Sam Fakename",
+    "email": "customer10@example.test",
+    "address": "10 Example Street"
+  },
+  "C0011": {
+    "card_id": "C0011",
+    "home_country": "DE",
+    "avg_amount": 130.54,
+    "cardholder_name": "Jamie Samplesmith",
+    "email": "customer11@example.test",
+    "address": "11 Example Street"
+  },
+  "C0012": {
+    "card_id": "C0012",
+    "home_country": "DE",
+    "avg_amount": 63.7,
+    "cardholder_name": "Avery Demoson",
+    "email": "customer12@example.test",
+    "address": "12 Example Street"
+  },
+  "C0013": {
+    "card_id": "C0013",
+    "home_country": "US",
+    "avg_amount": 165.27,
+    "cardholder_name": "Alex Testperson",
+    "email": "customer13@example.test",
+    "address": "13 Example Street"
+  },
+  "C0014": {
+    "card_id": "C0014",
+    "home_country": "IN",
+    "avg_amount": 117.66,
+    "cardholder_name": "Casey Fakename",
+    "email": "customer14@example.test",
+    "address": "14 Example Street"
+  },
+  "C0015": {
+    "card_id": "C0015",
+    "home_country": "GB",
+    "avg_amount": 75.38,
+    "cardholder_name": "Jordan Dummyton",
+    "email": "customer15@example.test",
+    "address": "15 Example Street"
+  },
+  "C0016": {
+    "card_id": "C0016",
+    "home_country": "US",
+    "avg_amount": 134.8,
+    "cardholder_name": "Jordan Dummyton",
+    "email": "customer16@example.test",
+    "address": "16 Example Street"
+  },
+  "C0017": {
+    "card_id": "C0017",
+    "home_country": "FR",
+    "avg_amount": 59.11,
+    "cardholder_name": "Casey Mockwell",
+    "email": "customer17@example.test",
+    "address": "17 Example Street"
+  },
+  "C0018": {
+    "card_id": "C0018",
+    "home_country": "IN",
+    "avg_amount": 177.97,
+    "cardholder_name": "Sam Testperson",
+    "email": "customer18@example.test",
+    "address": "18 Example Street"
+  },
+  "C0019": {
+    "card_id": "C0019",
+    "home_country": "US",
+    "avg_amount": 138.52,
+    "cardholder_name": "Alex Testperson",
+    "email": "customer19@example.test",
+    "address": "19 Example Street"
+  },
+  "C0020": {
+    "card_id": "C0020",
+    "home_country": "IN",
+    "avg_amount": 49.94,
+    "cardholder_name": "Alex Samplesmith",
+    "email": "customer20@example.test",
+    "address": "20 Example Street"
+  },
+  "C0021": {
+    "card_id": "C0021",
+    "home_country": "US",
+    "avg_amount": 76.81,
+    "cardholder_name": "Quinn Dummyton",
+    "email": "customer21@example.test",
+    "address": "21 Example Street"
+  },
+  "C0022": {
+    "card_id": "C0022",
+    "home_country": "GB",
+    "avg_amount": 115.82,
+    "cardholder_name": "Alex Samplesmith",
+    "email": "customer22@example.test",
+    "address": "22 Example Street"
+  },
+  "C0023": {
+    "card_id": "C0023",
+    "home_country": "US",
+    "avg_amount": 134.81,
+    "cardholder_name": "Morgan Testperson",
+    "email": "customer23@example.test",
+    "address": "23 Example Street"
+  },
+  "C0024": {
+    "card_id": "C0024",
+    "home_country": "GB",
+    "avg_amount": 43.65,
+    "cardholder_name": "Quinn Testperson",
+    "email": "customer24@example.test",
+    "address": "24 Example Street"
+  },
+  "C0025": {
+    "card_id": "C0025",
+    "home_country": "FR",
+    "avg_amount": 122.04,
+    "cardholder_name": "Riley Samplesmith",
+    "email": "customer25@example.test",
+    "address": "25 Example Street"
+  },
+  "C0026": {
+    "card_id": "C0026",
+    "home_country": "DE",
+    "avg_amount": 63.81,
+    "cardholder_name": "Casey Testperson",
+    "email": "customer26@example.test",
+    "address": "26 Example Street"
+  },
+  "C0027": {
+    "card_id": "C0027",
+    "home_country": "US",
+    "avg_amount": 133.54,
+    "cardholder_name": "Avery Demoson",
+    "email": "customer27@example.test",
+    "address": "27 Example Street"
+  },
+  "C0028": {
+    "card_id": "C0028",
+    "home_country": "IN",
+    "avg_amount": 125.25,
+    "cardholder_name": "Alex Testperson",
+    "email": "customer28@example.test",
+    "address": "28 Example Street"
+  },
+  "C0029": {
+    "card_id": "C0029",
+    "home_country": "GB",
+    "avg_amount": 174.47,
+    "cardholder_name": "Jamie Mockwell",
+    "email": "customer29@example.test",
+    "address": "29 Example Street"
+  },
+  "C0030": {
+    "card_id": "C0030",
+    "home_country": "US",
+    "avg_amount": 131.76,
+    "cardholder_name": "Morgan Samplesmith",
+    "email": "customer30@example.test",
+    "address": "30 Example Street"
+  },
+  "C0031": {
+    "card_id": "C0031",
+    "home_country": "US",
+    "avg_amount": 58.12,
+    "cardholder_name": "Casey Dummyton",
+    "email": "customer31@example.test",
+    "address": "31 Example Street"
+  },
+  "C0032": {
+    "card_id": "C0032",
+    "home_country": "IN",
+    "avg_amount": 77.8,
+    "cardholder_name": "Quinn Dummyton",
+    "email": "customer32@example.test",
+    "address": "32 Example Street"
+  },
+  "C0033": {
+    "card_id": "C0033",
+    "home_country": "FR",
+    "avg_amount": 151.99,
+    "cardholder_name": "Jordan Fakename",
+    "email": "customer33@example.test",
+    "address": "33 Example Street"
+  },
+  "C0034": {
+    "card_id": "C0034",
+    "home_country": "IN",
+    "avg_amount": 6386.82,
+    "cardholder_name": "Avery Testperson",
+    "email": "customer34@example.test",
+    "address": "34 Example Street"
+  },
+  "C0035": {
+    "card_id": "C0035",
+    "home_country": "FR",
+    "avg_amount": 7293.8,
+    "cardholder_name": "Quinn Dummyton",
+    "email": "customer35@example.test",
+    "address": "35 Example Street"
+  },
+  "C0036": {
+    "card_id": "C0036",
+    "home_country": "GB",
+    "avg_amount": 111.53,
+    "cardholder_name": "Morgan Dummyton",
+    "email": "customer36@example.test",
+    "address": "36 Example Street"
+  },
+  "C0037": {
+    "card_id": "C0037",
+    "home_country": "FR",
+    "avg_amount": 179.53,
+    "cardholder_name": "Alex Fakename",
+    "email": "customer37@example.test",
+    "address": "37 Example Street"
+  },
+  "C0038": {
+    "card_id": "C0038",
+    "home_country": "DE",
+    "avg_amount": 150.16,
+    "cardholder_name": "Morgan Mockwell",
+    "email": "customer38@example.test",
+    "address": "38 Example Street"
+  },
+  "C0039": {
+    "card_id": "C0039",
+    "home_country": "DE",
+    "avg_amount": 162.9,
+    "cardholder_name": "Jamie Demoson",
+    "email": "customer39@example.test",
+    "address": "39 Example Street"
+  },
+  "C0040": {
+    "card_id": "C0040",
+    "home_country": "DE",
+    "avg_amount": 121.01,
+    "cardholder_name": "Quinn Testperson",
+    "email": "customer40@example.test",
+    "address": "40 Example Street"
+  }
+}
